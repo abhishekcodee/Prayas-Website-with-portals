@@ -642,7 +642,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .back-link:hover {
-    color: #ef6b6b;
+    color: #e4572e;
 }
 
 .candidate-profile-hero {
@@ -655,7 +655,7 @@ $pageTitle = $displayName . " - Candidate Profile";
     align-items: center;
     gap: 25px;
     margin-bottom: 20px;
-    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 8px 30px rgba(11, 20, 36, 0.04);
 }
 
 .candidate-identity {
@@ -669,8 +669,8 @@ $pageTitle = $displayName . " - Candidate Profile";
     height: 105px;
     border-radius: 18px;
     overflow: hidden;
-    background: #fff1f2;
-    border: 1px solid #ffe4e6;
+    background: #fdeee8;
+    border: 1px solid #fbdccf;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -686,12 +686,12 @@ $pageTitle = $displayName . " - Candidate Profile";
 .candidate-photo-placeholder {
     font-size: 38px;
     font-weight: 800;
-    color: #e25555;
+    color: #c9441d;
 }
 
 .candidate-label {
     display: inline-block;
-    color: #ef6b6b;
+    color: #e4572e;
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 1px;
@@ -700,7 +700,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 
 .candidate-name {
     margin: 0 0 8px;
-    color: #0f172a;
+    color: #0b1424;
     font-size: 27px;
     line-height: 1.2;
 }
@@ -762,7 +762,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .status-card-value {
-    color: #0f172a;
+    color: #0b1424;
     font-size: 14px;
     font-weight: 800;
 }
@@ -797,7 +797,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 
 .section-heading span {
     display: block;
-    color: #ef6b6b;
+    color: #e4572e;
     font-size: 9px;
     font-weight: 800;
     letter-spacing: .8px;
@@ -806,7 +806,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 
 .section-heading h2 {
     margin: 0;
-    color: #0f172a;
+    color: #0b1424;
     font-size: 17px;
 }
 
@@ -833,7 +833,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .info-item-value {
-    color: #1e293b;
+    color: #1c2b45;
     font-size: 12px;
     line-height: 1.6;
     font-weight: 600;
@@ -873,7 +873,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .profile-table td strong {
-    color: #0f172a;
+    color: #0b1424;
 }
 
 .skills-wrap {
@@ -891,7 +891,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .skill-name {
-    color: #0f172a;
+    color: #0b1424;
     font-size: 12px;
     font-weight: 700;
 }
@@ -918,7 +918,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 
 .detail-card h3 {
     margin: 0 0 7px;
-    color: #0f172a;
+    color: #0b1424;
     font-size: 14px;
 }
 
@@ -966,7 +966,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 .file-card h3 {
     margin: 0 0 7px;
     font-size: 14px;
-    color: #0f172a;
+    color: #0b1424;
 }
 
 .file-card p {
@@ -996,18 +996,18 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .file-btn:hover {
-    border-color: #ef6b6b;
-    color: #e25555;
+    border-color: #e4572e;
+    color: #c9441d;
 }
 
 .file-btn-primary {
-    background: #ef6b6b;
-    border-color: #ef6b6b;
+    background: #e4572e;
+    border-color: #e4572e;
     color: #ffffff;
 }
 
 .file-btn-primary:hover {
-    background: #e25555;
+    background: #c9441d;
     color: #ffffff;
 }
 
@@ -1019,7 +1019,7 @@ $pageTitle = $displayName . " - Candidate Profile";
     width: 100%;
     max-width: 760px;
     border-radius: 12px;
-    background: #0f172a;
+    background: #0b1424;
 }
 
 .empty-state {
@@ -1142,7 +1142,7 @@ $pageTitle = $displayName . " - Candidate Profile";
 
     background: #ffffff;
 
-    color: #0f172a;
+    color: #0b1424;
 
     font-family: inherit;
     font-size: 12px;
@@ -1155,11 +1155,11 @@ $pageTitle = $displayName . " - Candidate Profile";
 }
 
 .review-control:focus {
-    border-color: #ef6b6b;
+    border-color: #e4572e;
 
     box-shadow:
         0 0 0 3px
-        rgba(239, 107, 107, .10);
+        rgba(228, 87, 46, .10);
 }
 
 textarea.review-control {
@@ -1180,7 +1180,7 @@ textarea.review-control {
 
     padding: 11px 20px;
 
-    background: #ef6b6b;
+    background: #e4572e;
 
     color: #ffffff;
 
@@ -1193,7 +1193,7 @@ textarea.review-control {
 }
 
 .review-submit:hover {
-    background: #e25555;
+    background: #c9441d;
     transform: translateY(-1px);
 }
 
@@ -1233,9 +1233,9 @@ textarea.review-control {
 }
 
 .toolbar-btn.primary{
-    background:#ef6b6b;
+    background:#e4572e;
     color:#fff;
-    border-color:#ef6b6b;
+    border-color:#e4572e;
 }
 
 .toolbar-btn.success{
@@ -1245,13 +1245,15 @@ textarea.review-control {
 }
 
 .toolbar-btn.dark{
-    background:#0f172a;
+    background:#0b1424;
     color:#fff;
-    border-color:#0f172a;
+    border-color:#0b1424;
 }
 
 </style>
 
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 
 <body>

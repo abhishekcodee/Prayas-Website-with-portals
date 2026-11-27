@@ -27,7 +27,7 @@ if (isset($_SESSION['photo_error'])) {
     background: #FFFFFF;
     border-radius: 20px;
     border: 1px solid #E2E8F0;
-    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    box-shadow: 0 10px 30px rgba(11, 20, 36, 0.06);
     overflow: hidden;
 }
 
@@ -36,7 +36,7 @@ if (isset($_SESSION['photo_error'])) {
     width: 100%;
     border-radius: 16px;
     overflow: hidden;
-    background: #0F172A;
+    background: #0b1424;
     box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4);
 }
 
@@ -110,6 +110,8 @@ canvas {
     cursor: not-allowed;
 }
 </style>
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 
 <body class="bg-light">

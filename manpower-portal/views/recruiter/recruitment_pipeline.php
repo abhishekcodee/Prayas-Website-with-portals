@@ -195,12 +195,12 @@ require_once __DIR__ . '/../../includes/sidebar.php';
         <?php require_once __DIR__ . '/../../includes/alerts.php'; ?>
 
         <!-- Page Header -->
-        <div class="card-enterprise mb-4" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #ffffff; border: none;">
+        <div class="card-enterprise mb-4" style="background: linear-gradient(135deg, #0b1424 0%, #1c2b45 100%); color: #ffffff; border: none;">
             <div class="card-body p-4">
                 <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
                     <div>
                         <div class="d-flex align-items-center mb-2">
-                            <span class="badge" style="background-color: #EF6B6B; color: #ffffff; font-weight: 700; letter-spacing: 0.5px; margin-right: 12px; font-size: 0.75rem;">
+                            <span class="badge" style="background-color: #e4572e; color: #ffffff; font-weight: 700; letter-spacing: 0.5px; margin-right: 12px; font-size: 0.75rem;">
                                 RECRUITMENT OPERATIONS
                             </span>
                             <span class="text-white-50 small">PRAYAS Automated Pipeline Engine</span>
@@ -216,7 +216,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                         <a href="<?= app_url('/views/recruiter/candidate_matching.php') ?><?= $reqFilter ? '?requirement_id=' . $reqFilter : '' ?>" class="btn btn-outline-light btn-sm">
                             <i class="bi bi-cpu me-1"></i>Sourcing &amp; Matching
                         </a>
-                        <a href="<?= app_url('/views/recruiter/recruitment_reports.php') ?><?= $reqFilter ? '?requirement_id=' . $reqFilter : '' ?>" class="btn btn-sm text-white" style="background-color: #EF6B6B;">
+                        <a href="<?= app_url('/views/recruiter/recruitment_reports.php') ?><?= $reqFilter ? '?requirement_id=' . $reqFilter : '' ?>" class="btn btn-sm text-white" style="background-color: #e4572e;">
                             <i class="bi bi-pie-chart-fill me-1"></i>Pipeline Reports &amp; Analytics
                         </a>
                     </div>

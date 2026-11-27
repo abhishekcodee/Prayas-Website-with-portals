@@ -25,6 +25,9 @@ if(!isset($_SESSION['experience_type']) || $_SESSION['experience_type']!="Experi
 
 <link rel="stylesheet" href="../../assets/css/experience-details.css">
 
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 
 <body class="bg-light">

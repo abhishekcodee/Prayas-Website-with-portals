@@ -105,6 +105,8 @@ if (isset($_POST['register'])) {
     <title>Student Registration | PRAYAS Student Portal</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="assets/css/prayas-portal.css">
 </head>
 <body>
 
@@ -232,7 +234,7 @@ if (isset($_POST['register'])) {
 
             <div style="margin-bottom: 18px; text-align: left; font-size: 0.85rem; color: #475569;">
                 <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none;">
-                    <input type="checkbox" name="device_authorize" value="1" checked required style="accent-color: #2563EB; width: 16px; height: 16px;">
+                    <input type="checkbox" name="device_authorize" value="1" checked required style="accent-color: #0c2d5e; width: 16px; height: 16px;">
                     <span>Authorize device account access for registration</span>
                 </label>
             </div>

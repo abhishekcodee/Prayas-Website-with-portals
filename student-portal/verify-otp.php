@@ -97,6 +97,8 @@ $fallback_otp = $_SESSION['login_otp_sent'] ?? '';
     <title>OTP Verification | PRAYAS Student Portal</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="assets/css/prayas-portal.css">
 </head>
 <body>
 

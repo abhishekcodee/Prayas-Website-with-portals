@@ -1,16 +1,16 @@
 /* Resume Preview Stylesheet for PRAYAS Student Portal */
 
 :root {
-  --navy-dark: #0F172A;
-  --coral-accent: #E11D48;
-  --border-color: #E2E8F0;
-  --bg-slate: #F8FAFC;
+  --navy-dark: #0c2d5e;
+  --coral-accent: #c9441d;
+  --border-color: #e4e8ef;
+  --bg-slate: #f5f7fb;
 }
 
 body {
   background-color: #F1F5F9;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  color: #1E293B;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #1c2b45;
   padding: 40px 15px;
 }
 
@@ -20,7 +20,7 @@ body {
   background: #ffffff;
   padding: 45px 50px;
   border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(11, 20, 36, 0.08);
   border: 1px solid var(--border-color);
 }
 
@@ -41,7 +41,7 @@ body {
   letter-spacing: 1px;
   margin-top: 24px;
   margin-bottom: 12px;
-  border-bottom: 2px solid #FFE4E6;
+  border-bottom: 2px solid #fbdccf;
   padding-bottom: 4px;
 }
 

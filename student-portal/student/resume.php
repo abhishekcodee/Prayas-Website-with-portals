@@ -28,6 +28,8 @@ $fromSummary = isset($_GET['from']) && $_GET['from'] == "summary";
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="../assets/css/resume.css">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 
 <body>

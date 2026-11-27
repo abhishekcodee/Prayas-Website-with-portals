@@ -54,8 +54,9 @@ function requireCSRF(): void
                 // Ignore audit log failure during security termination
             }
 
-            echo '<!DOCTYPE html><html><head><title>403 Forbidden - CSRF Error</title>';
+            echo '<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><title>403 Forbidden - CSRF Error</title>';
             echo '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">';
+            echo '<link rel="stylesheet" href="' . app_url('/assets/css/prayas-portal.css') . '">';
             echo '</head><body class="bg-light d-flex align-items-center min-vh-100">';
             echo '<div class="container text-center"><div class="card p-5 shadow-sm mx-auto" style="max-width:500px;">';
             echo '<h2 class="text-danger mb-3">Security Validation Failed</h2>';

@@ -53,7 +53,7 @@ $badgeStyle = match ($verStatus) {
         <?php require_once __DIR__ . '/../../includes/alerts.php'; ?>
 
         <!-- SECTION 1: Industry Profile Summary Banner -->
-        <div class="card-enterprise mb-4" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #ffffff; border: none;">
+        <div class="card-enterprise mb-4" style="background: linear-gradient(135deg, #0b1424 0%, #1c2b45 100%); color: #ffffff; border: none;">
             <div class="card-body p-4">
                 <div class="row align-items-center">
                     <div class="col-md-8">
@@ -61,7 +61,7 @@ $badgeStyle = match ($verStatus) {
                             <?php if (!empty($company['company_logo'])): ?>
                                 <img src="<?= e($company['company_logo']) ?>" alt="Logo" class="rounded me-3" style="max-height: 52px; max-width: 80px; object-fit: contain; background: #fff; padding: 4px;">
                             <?php else: ?>
-                                <div class="rounded me-3 d-flex align-items-center justify-content-center bg-white text-dark fw-bold" style="width: 52px; height: 52px; font-size: 1.35rem; color: #0F172A;">
+                                <div class="rounded me-3 d-flex align-items-center justify-content-center bg-white text-dark fw-bold" style="width: 52px; height: 52px; font-size: 1.35rem; color: #0b1424;">
                                     <?= strtoupper(substr($company['company_name'] ?? 'C', 0, 1)) ?>
                                 </div>
                             <?php endif; ?>

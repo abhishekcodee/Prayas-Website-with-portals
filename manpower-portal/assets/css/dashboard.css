@@ -4,26 +4,26 @@
  * Technology: Bootstrap 5 + Custom Modern Enterprise Theme
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
 
 /* ==========================================================================
    1. BRANDING & CENTRALIZED COLOR SYSTEM
    ========================================================================== */
 :root {
     /* Brand Core Colors */
-    --primary: #EF6B6B;
-    --primary-hover: #E25555;
-    --primary-light: rgba(239, 107, 107, 0.12);
-    --primary-focus: rgba(239, 107, 107, 0.25);
+    --primary: #e4572e;
+    --primary-hover: #c9441d;
+    --primary-light: rgba(228, 87, 46, 0.12);
+    --primary-focus: rgba(228, 87, 46, 0.25);
 
     /* Layout & Neutral Colors */
-    --deep-navy: #0F172A;
-    --navy-surface: #1E293B;
-    --secondary-text: #475569;
-    --muted-text: #64748B;
-    --background: #F8FAFC;
+    --deep-navy: #0c2d5e;
+    --navy-surface: #123a73;
+    --secondary-text: #4b5568;
+    --muted-text: #6b7487;
+    --background: #f5f7fb;
     --card-background: #FFFFFF;
-    --border: #E2E8F0;
+    --border: #e4e8ef;
     --border-light: #F1F5F9;
 
     /* Semantic Feedback Colors */
@@ -33,12 +33,12 @@
     --warning-light: #FEF3C7;
     --danger: #DC2626;
     --danger-light: #FEE2E2;
-    --info: #2563EB;
+    --info: #0c2d5e;
     --info-light: #DBEAFE;
 
     /* Backward compatibility aliases */
     --prayas-navy: var(--deep-navy);
-    --prayas-blue: #1E3A8A;
+    --prayas-blue: #0c2d5e;
     --prayas-gold: var(--primary);
     --prayas-slate: var(--navy-surface);
     --prayas-light: var(--background);
@@ -50,7 +50,7 @@
     --top-header-height: 64px;
 
     /* Typography */
-    --font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 /* ==========================================================================
@@ -180,7 +180,7 @@ a:hover {
 }
 
 #sidebar .brand-header {
-    background: rgba(15, 23, 42, 0.95);
+    background: rgba(11, 20, 36, 0.95);
     padding: 16px 20px;
     height: var(--top-header-height);
     display: flex;
@@ -299,7 +299,7 @@ body.sidebar-collapsed #main-content {
     position: sticky;
     top: 0;
     z-index: 1020;
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    box-shadow: 0 1px 2px rgba(11, 20, 36, 0.03);
     width: 100%;
 }
 
@@ -424,7 +424,7 @@ body.sidebar-collapsed #main-content {
     background-color: var(--primary-hover) !important;
     border-color: var(--primary-hover) !important;
     color: #FFFFFF !important;
-    box-shadow: 0 2px 6px rgba(239, 107, 107, 0.3);
+    box-shadow: 0 2px 6px rgba(228, 87, 46, 0.3);
 }
 
 .btn-primary:focus,
@@ -562,7 +562,7 @@ body.sidebar-collapsed #main-content {
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 20px;
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 1px 3px rgba(11, 20, 36, 0.04);
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     height: 100%;
     position: relative;
@@ -572,7 +572,7 @@ body.sidebar-collapsed #main-content {
 .stat-card:hover,
 .summary-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 6px 18px rgba(11, 20, 36, 0.08);
     border-color: #CBD5E1;
 }
 
@@ -642,7 +642,7 @@ body.sidebar-collapsed #main-content {
     background: var(--card-background);
     border: 1px solid var(--border);
     border-radius: 12px;
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 1px 3px rgba(11, 20, 36, 0.04);
     margin-bottom: 20px;
     overflow: hidden;
 }
@@ -671,7 +671,7 @@ body.sidebar-collapsed #main-content {
     background: var(--card-background);
     border: 1px solid var(--border);
     border-radius: 12px;
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 1px 3px rgba(11, 20, 36, 0.04);
     overflow: hidden;
     margin-bottom: 20px;
 }
@@ -764,7 +764,7 @@ body.sidebar-collapsed #main-content {
 
 .badge-in-progress {
     background: #DBEAFE;
-    color: #1E40AF;
+    color: #071c3d;
 }
 
 .badge-partially-fulfilled {
@@ -895,7 +895,7 @@ body.sidebar-collapsed #main-content {
 .modal-content {
     border-radius: 14px;
     border: 1px solid var(--border);
-    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15);
+    box-shadow: 0 20px 40px rgba(11, 20, 36, 0.15);
 }
 
 .modal-header {
@@ -915,7 +915,7 @@ body.sidebar-collapsed #main-content {
 .dropdown-menu {
     border-radius: 10px;
     border: 1px solid var(--border);
-    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 10px 25px rgba(11, 20, 36, 0.08);
     padding: 6px 0;
     font-size: 0.875rem;
 }
@@ -954,7 +954,7 @@ body.sidebar-collapsed #main-content {
 
 .nav-tabs-custom .nav-link:hover {
     color: var(--primary);
-    border-bottom-color: rgba(239, 107, 107, 0.4);
+    border-bottom-color: rgba(228, 87, 46, 0.4);
 }
 
 .nav-tabs-custom .nav-link.active {
@@ -975,7 +975,7 @@ body.sidebar-collapsed #main-content {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(15, 23, 42, 0.5);
+    background: rgba(11, 20, 36, 0.5);
     z-index: 1030;
     backdrop-filter: blur(2px);
 }

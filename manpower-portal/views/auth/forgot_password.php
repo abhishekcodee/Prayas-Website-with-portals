@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
@@ -52,16 +52,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             --brand-primary-hover: #DC2626;
             --brand-navy-950: #070B14;
             --brand-navy-900: #0B1120;
-            --text-heading: #0F172A;
+            --text-heading: #0b1424;
             --text-body: #475569;
         }
 
         body {
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background-color: var(--brand-navy-950);
             background-image: 
                 radial-gradient(circle at 20% 20%, rgba(239, 68, 68, 0.15) 0%, transparent 45%),
-                radial-gradient(circle at 80% 80%, rgba(37, 99, 235, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(12, 45, 94, 0.12) 0%, transparent 50%),
                 linear-gradient(180deg, #070B14 0%, #0B1120 100%);
             min-height: 100vh;
             display: flex;
@@ -140,7 +140,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             width: 100%;
             padding: 12px 14px 12px 0;
             font-size: 0.94rem;
-            color: #0F172A;
+            color: #0b1424;
             background: transparent;
             font-family: inherit;
         }
@@ -177,7 +177,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         .auth-footer a {
-            color: #0F172A;
+            color: #0b1424;
             font-weight: 700;
             text-decoration: none;
             transition: color 0.2s ease;
@@ -187,6 +187,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             color: var(--brand-primary);
         }
     </style>
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 <body>
 <?php require_once __DIR__ . '/../../includes/portal_header.php'; ?>

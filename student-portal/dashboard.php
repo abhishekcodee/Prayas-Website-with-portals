@@ -58,22 +58,22 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Candidate Executive Dashboard | PRAYAS Student Portal</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles/main.css">
     <style>
         :root {
-            --navy-dark: #0F172A;
-            --navy-card: #1E293B;
-            --coral-accent: #FF5252;
-            --coral-dark: #E11D48;
+            --navy-dark: #0b1424;
+            --navy-card: #1c2b45;
+            --coral-accent: #e4572e;
+            --coral-dark: #c9441d;
             --coral-light: #FF7878;
             --emerald-accent: #10B981;
-            --blue-accent: #3B82F6;
+            --blue-accent: #1d4f91;
             --indigo-accent: #6366F1;
             --amber-accent: #F59E0B;
             --bg-slate: #F8FAFC;
             --border-line: #E2E8F0;
-            --text-heading: #0F172A;
+            --text-heading: #0b1424;
             --text-muted: #64748B;
             --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
         }
@@ -84,7 +84,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
 
         body {
             background-color: #F8FAFC;
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             color: var(--navy-dark);
             margin: 0;
             padding: 0;
@@ -121,7 +121,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border-bottom: 1px solid var(--border-line);
-            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+            box-shadow: 0 4px 20px rgba(11, 20, 36, 0.03);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -157,7 +157,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         }
 
         .dash-portal-tag {
-            background: rgba(255, 82, 82, 0.12);
+            background: rgba(228, 87, 46, 0.12);
             color: var(--coral-accent);
             font-weight: 800;
             font-size: 0.72rem;
@@ -165,7 +165,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             border-radius: 8px;
             letter-spacing: 0.8px;
             text-transform: uppercase;
-            border: 1px solid rgba(255, 82, 82, 0.2);
+            border: 1px solid rgba(228, 87, 46, 0.2);
         }
 
         .dash-nav-links {
@@ -187,7 +187,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
 
         .dash-nav-links a:hover {
             color: var(--coral-accent);
-            background: rgba(255, 82, 82, 0.06);
+            background: rgba(228, 87, 46, 0.06);
         }
 
         .dash-header-actions {
@@ -208,7 +208,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         }
 
         .dash-user-pill:hover {
-            border-color: rgba(255, 82, 82, 0.3);
+            border-color: rgba(228, 87, 46, 0.3);
         }
 
         .dash-avatar-wrapper {
@@ -221,7 +221,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             border-radius: 50%;
             object-fit: cover;
             border: 2px solid var(--coral-accent);
-            box-shadow: 0 4px 12px rgba(255, 82, 82, 0.25);
+            box-shadow: 0 4px 12px rgba(228, 87, 46, 0.25);
             display: block;
         }
 
@@ -258,7 +258,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
 
         .btn-dash-logout {
             background: #FFF1F1;
-            color: #E11D48;
+            color: #c9441d;
             border: 1px solid #FCD3D3;
             padding: 9px 18px;
             border-radius: 12px;
@@ -275,7 +275,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             background: var(--coral-accent);
             color: #FFFFFF;
             border-color: var(--coral-accent);
-            box-shadow: 0 6px 18px rgba(255, 82, 82, 0.35);
+            box-shadow: 0 6px 18px rgba(228, 87, 46, 0.35);
             transform: translateY(-1px);
         }
 
@@ -293,15 +293,15 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         /* Hero Executive Welcome Banner */
         .hero-banner {
             background:
-                radial-gradient(circle at 90% 10%, rgba(255, 82, 82, 0.25) 0%, transparent 45%),
+                radial-gradient(circle at 90% 10%, rgba(228, 87, 46, 0.25) 0%, transparent 45%),
                 radial-gradient(circle at 10% 90%, rgba(59, 130, 246, 0.2) 0%, transparent 45%),
-                linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #0F172A 100%);
+                linear-gradient(135deg, #0b1424 0%, #1c2b45 60%, #0b1424 100%);
             border-radius: 24px;
             padding: 40px 48px;
             color: #FFFFFF;
             position: relative;
             overflow: hidden;
-            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.16);
+            box-shadow: 0 20px 45px rgba(11, 20, 36, 0.16);
             margin-bottom: 36px;
             border: 1px solid rgba(255, 255, 255, 0.12);
         }
@@ -324,8 +324,8 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(255, 82, 82, 0.15);
-            border: 1px solid rgba(255, 82, 82, 0.35);
+            background: rgba(228, 87, 46, 0.15);
+            border: 1px solid rgba(228, 87, 46, 0.35);
             color: #FF8A8A;
             font-size: 0.78rem;
             font-weight: 800;
@@ -375,7 +375,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         }
 
         .btn-hero-primary {
-            background: linear-gradient(135deg, #FF5252 0%, #E11D48 100%);
+            background: linear-gradient(135deg, #e4572e 0%, #c9441d 100%);
             color: #FFFFFF;
             padding: 13px 26px;
             border-radius: 14px;
@@ -385,13 +385,13 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            box-shadow: 0 8px 24px rgba(255, 82, 82, 0.4);
+            box-shadow: 0 8px 24px rgba(228, 87, 46, 0.4);
             transition: all 0.3s var(--ease-out);
         }
 
         .btn-hero-primary:hover {
             transform: translateY(-3px);
-            box-shadow: 0 14px 32px rgba(255, 82, 82, 0.55);
+            box-shadow: 0 14px 32px rgba(228, 87, 46, 0.55);
             color: #FFFFFF;
         }
 
@@ -439,12 +439,12 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             left: 0;
             width: 100%;
             height: 4px;
-            background: linear-gradient(90deg, #FF5252, #10B981, #3B82F6);
+            background: linear-gradient(90deg, #e4572e, #10B981, #1d4f91);
         }
 
         .candidate-pass-card:hover {
             transform: translateY(-5px) scale(1.01);
-            border-color: rgba(255, 82, 82, 0.4);
+            border-color: rgba(228, 87, 46, 0.4);
             box-shadow: 0 22px 48px rgba(0, 0, 0, 0.35);
         }
 
@@ -494,7 +494,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             border-radius: 16px;
             object-fit: cover;
             border: 2px solid var(--coral-accent);
-            box-shadow: 0 6px 16px rgba(255, 82, 82, 0.3);
+            box-shadow: 0 6px 16px rgba(228, 87, 46, 0.3);
         }
 
         .pass-verified-icon {
@@ -510,7 +510,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             position: absolute;
             bottom: -4px;
             right: -4px;
-            border: 2px solid #0F172A;
+            border: 2px solid #0b1424;
         }
 
         .pass-user-info {
@@ -619,7 +619,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
 
         .hero-metric-card:hover {
             background: rgba(255, 255, 255, 0.12);
-            border-color: rgba(255, 82, 82, 0.5);
+            border-color: rgba(228, 87, 46, 0.5);
             transform: translateY(-3px);
             box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
         }
@@ -637,8 +637,8 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         }
 
         .icon-coral {
-            background: linear-gradient(135deg, #FF5252 0%, #E11D48 100%);
-            box-shadow: 0 6px 16px rgba(255, 82, 82, 0.4);
+            background: linear-gradient(135deg, #e4572e 0%, #c9441d 100%);
+            box-shadow: 0 6px 16px rgba(228, 87, 46, 0.4);
         }
 
         .icon-emerald {
@@ -647,7 +647,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         }
 
         .icon-blue {
-            background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+            background: linear-gradient(135deg, #1d4f91 0%, #0c2d5e 100%);
             box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
         }
 
@@ -688,7 +688,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             width: 36px;
             height: 36px;
             border-radius: 10px;
-            background: rgba(255, 82, 82, 0.12);
+            background: rgba(228, 87, 46, 0.12);
             color: var(--coral-accent);
             display: flex;
             align-items: center;
@@ -709,7 +709,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             border-radius: 20px;
             padding: 32px 28px 24px;
             border: 1px solid var(--border-line);
-            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+            box-shadow: 0 8px 24px rgba(11, 20, 36, 0.04);
             transition: all 0.35s var(--ease-out);
             display: flex;
             flex-direction: column;
@@ -731,12 +731,12 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
 
         .module-card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.09);
-            border-color: rgba(255, 82, 82, 0.35);
+            box-shadow: 0 20px 40px rgba(11, 20, 36, 0.09);
+            border-color: rgba(228, 87, 46, 0.35);
         }
 
         .module-card:hover::before {
-            background: linear-gradient(90deg, #FF5252, #FF7878);
+            background: linear-gradient(90deg, #e4572e, #FF7878);
         }
 
         .module-icon-wrap {
@@ -767,12 +767,12 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
         }
 
         .icon-wrap-coral {
-            background: linear-gradient(135deg, #FF5252 0%, #E11D48 100%);
-            box-shadow: 0 8px 20px rgba(255, 82, 82, 0.35);
+            background: linear-gradient(135deg, #e4572e 0%, #c9441d 100%);
+            box-shadow: 0 8px 20px rgba(228, 87, 46, 0.35);
         }
 
         .icon-wrap-blue {
-            background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+            background: linear-gradient(135deg, #1d4f91 0%, #0c2d5e 100%);
             box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
         }
 
@@ -815,7 +815,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             background: var(--coral-accent);
             color: #FFFFFF;
             border-color: var(--coral-accent);
-            box-shadow: 0 8px 20px rgba(255, 82, 82, 0.35);
+            box-shadow: 0 8px 20px rgba(228, 87, 46, 0.35);
         }
 
         .module-card:hover .btn-module-link i {
@@ -839,17 +839,34 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             }
         }
 
+        @media (max-width: 576px) {
+            .bottom-split-grid,
+            .hero-content-split {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .panel-box {
+                padding: 22px 18px;
+                min-width: 0;
+            }
+
+            .panel-head {
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+        }
+
         .panel-box {
             background: #FFFFFF;
             border-radius: 20px;
             padding: 32px;
             border: 1px solid var(--border-line);
-            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+            box-shadow: 0 8px 24px rgba(11, 20, 36, 0.04);
             transition: box-shadow 0.3s ease;
         }
 
         .panel-box:hover {
-            box-shadow: 0 14px 32px rgba(15, 23, 42, 0.07);
+            box-shadow: 0 14px 32px rgba(11, 20, 36, 0.07);
         }
 
         .panel-head {
@@ -892,7 +909,7 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             background: #FFFFFF;
             border-color: var(--coral-accent);
             transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+            box-shadow: 0 6px 16px rgba(11, 20, 36, 0.05);
         }
 
         .competency-badge {
@@ -970,6 +987,8 @@ if ($candidate_photo !== 'assets/images/logo.png' && file_exists($candidate_phot
             font-weight: 800;
         }
     </style>
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="assets/css/prayas-portal.css">
 </head>
 <body>
 

@@ -123,25 +123,25 @@ if (!empty($profile['dob'])) {
     <title>Candidate Executive Summary Dossier | PRAYAS Student Portal</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --navy-dark: #0F172A;
-            --navy-card: #1E293B;
-            --coral-accent: #FF5252;
-            --coral-dark: #E11D48;
+            --navy-dark: #0b1424;
+            --navy-card: #1c2b45;
+            --coral-accent: #e4572e;
+            --coral-dark: #c9441d;
             --emerald-accent: #10B981;
-            --blue-accent: #3B82F6;
+            --blue-accent: #1d4f91;
             --indigo-accent: #6366F1;
             --bg-slate: #F8FAFC;
             --border-line: #E2E8F0;
-            --text-heading: #0F172A;
+            --text-heading: #0b1424;
             --text-muted: #64748B;
         }
 
         body {
             background-color: var(--bg-slate);
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             color: var(--navy-dark);
             margin: 0;
             padding: 0;
@@ -157,7 +157,7 @@ if (!empty($profile['dob'])) {
             position: sticky;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+            box-shadow: 0 4px 20px rgba(11, 20, 36, 0.04);
         }
 
         .summary-navbar-inner {
@@ -208,7 +208,7 @@ if (!empty($profile['dob'])) {
         }
 
         .btn-back-dashboard {
-            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            background: linear-gradient(135deg, #0b1424 0%, #1c2b45 100%);
             color: #FFFFFF !important;
             padding: 10px 22px;
             border-radius: 12px;
@@ -219,15 +219,15 @@ if (!empty($profile['dob'])) {
             align-items: center;
             gap: 8px;
             transition: all 0.25s ease;
-            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
+            box-shadow: 0 4px 14px rgba(11, 20, 36, 0.15);
             border: none;
         }
 
         .btn-back-dashboard:hover {
-            background: linear-gradient(135deg, #FF5252 0%, #E11D48 100%);
+            background: linear-gradient(135deg, #e4572e 0%, #c9441d 100%);
             color: #FFFFFF !important;
             transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(255, 82, 82, 0.3);
+            box-shadow: 0 8px 20px rgba(228, 87, 46, 0.3);
         }
 
         .btn-print-profile {
@@ -260,12 +260,12 @@ if (!empty($profile['dob'])) {
 
         /* Hero Header Card */
         .hero-dossier-card {
-            background: linear-gradient(135deg, #0F172A 0%, #1E293B 65%, #0F172A 100%);
+            background: linear-gradient(135deg, #0b1424 0%, #1c2b45 65%, #0b1424 100%);
             border-radius: 24px;
             padding: 36px 40px;
             color: #FFFFFF;
             margin-bottom: 28px;
-            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15);
+            box-shadow: 0 20px 40px rgba(11, 20, 36, 0.15);
             position: relative;
             overflow: hidden;
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -278,7 +278,7 @@ if (!empty($profile['dob'])) {
             right: -10%;
             width: 300px;
             height: 300px;
-            background: radial-gradient(circle, rgba(255, 82, 82, 0.2) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(228, 87, 46, 0.2) 0%, transparent 70%);
             pointer-events: none;
         }
 
@@ -313,7 +313,7 @@ if (!empty($profile['dob'])) {
             width: 32px;
             height: 32px;
             border-radius: 50%;
-            border: 3px solid #1E293B;
+            border: 3px solid #1c2b45;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -341,8 +341,8 @@ if (!empty($profile['dob'])) {
         }
 
         .hero-reg-pill {
-            background: rgba(255, 82, 82, 0.18);
-            border: 1px solid rgba(255, 82, 82, 0.4);
+            background: rgba(228, 87, 46, 0.18);
+            border: 1px solid rgba(228, 87, 46, 0.4);
             color: #FF8A8A;
             font-weight: 800;
             font-size: 0.85rem;
@@ -390,14 +390,14 @@ if (!empty($profile['dob'])) {
             background: #FFFFFF;
             border-radius: 20px;
             border: 1px solid var(--border-line);
-            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+            box-shadow: 0 10px 30px rgba(11, 20, 36, 0.04);
             padding: 28px 32px;
             margin-bottom: 24px;
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
         .dossier-card:hover {
-            box-shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
+            box-shadow: 0 14px 36px rgba(11, 20, 36, 0.07);
         }
 
         .card-header-clean {
@@ -429,7 +429,7 @@ if (!empty($profile['dob'])) {
             font-size: 1.05rem;
         }
 
-        .icon-box-coral { background: rgba(255, 82, 82, 0.12); color: var(--coral-accent); }
+        .icon-box-coral { background: rgba(228, 87, 46, 0.12); color: var(--coral-accent); }
         .icon-box-blue { background: rgba(59, 130, 246, 0.12); color: var(--blue-accent); }
         .icon-box-emerald { background: rgba(16, 185, 129, 0.12); color: var(--emerald-accent); }
         .icon-box-indigo { background: rgba(99, 102, 241, 0.12); color: var(--indigo-accent); }
@@ -527,7 +527,7 @@ if (!empty($profile['dob'])) {
 
         .chip-skill {
             background: #EFF6FF;
-            color: #1D4ED8;
+            color: #071c3d;
             border: 1px solid #BFDBFE;
         }
 
@@ -597,6 +597,24 @@ if (!empty($profile['dob'])) {
         }
 
         /* Print Styling */
+        @media (max-width: 640px) {
+            .summary-navbar-inner {
+                flex-wrap: wrap;
+                gap: 12px;
+                padding: 12px 16px;
+            }
+            .summary-nav-actions {
+                width: 100%;
+                gap: 8px;
+            }
+            .summary-nav-actions > * {
+                flex: 1 1 0;
+                justify-content: center;
+                padding: 10px 12px;
+                font-size: 0.82rem;
+            }
+        }
+
         @media print {
             .summary-navbar, .bottom-footer-bar, .btn-print-profile, .btn-back-dashboard {
                 display: none !important;
@@ -616,6 +634,8 @@ if (!empty($profile['dob'])) {
             }
         }
     </style>
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 <body>
 

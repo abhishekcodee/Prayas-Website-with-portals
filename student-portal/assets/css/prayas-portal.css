@@ -1,0 +1,330 @@
+/* =====================================================================
+   PRAYAS Portal Theme — shared design-system layer for the PHP portals
+   ---------------------------------------------------------------------
+   Same tokens as /assets/css/prayas.css (public website):
+   navy #0c2d5e · orange-coral #e4572e · Inter body · Sora display ·
+   Noto Sans Devanagari · 16px radius · soft shadows.
+
+   Loaded LAST on every portal page, after Bootstrap and the page's own
+   stylesheet. It only restyles: no content, hooks or layout logic.
+   An identical copy lives in student-portal/assets/css/ and
+   manpower-portal/assets/css/ (each portal deploys on its own) —
+   keep the two files in sync.
+   ===================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+/* ---------- 1. TOKENS ---------- */
+:root {
+  --px-navy: #0c2d5e;
+  --px-navy-strong: #071c3d;
+  --px-navy-2: #123a73;
+  --px-navy-soft: #e8eef8;
+  --px-coral: #e4572e;
+  --px-coral-strong: #c9441d;
+  --px-coral-soft: #fdeee8;
+  --px-coral-light: #ffc9a8;
+
+  --px-ink: #0b1424;
+  --px-ink-soft: #4b5568;
+  --px-ink-mute: #6b7487;
+  --px-paper: #ffffff;
+  --px-paper-alt: #f5f7fb;
+  --px-line: #e4e8ef;
+  --px-line-strong: #d3d9e3;
+
+  --px-radius-sm: 10px;
+  --px-radius: 16px;
+  --px-radius-lg: 24px;
+  --px-pill: 999px;
+
+  --px-sh-xs: 0 1px 2px rgba(11, 20, 36, .05);
+  --px-sh-sm: 0 1px 3px rgba(11, 20, 36, .06), 0 1px 2px rgba(11, 20, 36, .04);
+  --px-sh-md: 0 8px 24px -6px rgba(11, 20, 36, .10), 0 2px 6px rgba(11, 20, 36, .04);
+  --px-sh-lg: 0 24px 48px -12px rgba(11, 20, 36, .18);
+  --px-sh-brand: 0 10px 24px -6px rgba(228, 87, 46, .45);
+  --px-ring: 0 0 0 4px rgba(228, 87, 46, .18);
+
+  --px-font-body: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --px-font-display: 'Sora', 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --px-ease: cubic-bezier(.2, .7, .2, 1);
+
+  /* Bootstrap 5.3 runtime variables → PRAYAS */
+  --bs-font-sans-serif: var(--px-font-body);
+  --bs-body-font-family: var(--px-font-body);
+  --bs-body-color: var(--px-ink);
+  --bs-body-color-rgb: 11, 20, 36;
+  --bs-emphasis-color: var(--px-ink);
+  --bs-secondary-color: var(--px-ink-soft);
+  --bs-tertiary-bg: var(--px-paper-alt);
+  --bs-primary: var(--px-navy);
+  --bs-primary-rgb: 12, 45, 94;
+  --bs-primary-text-emphasis: var(--px-navy-strong);
+  --bs-primary-bg-subtle: var(--px-navy-soft);
+  --bs-primary-border-subtle: #c3d1e8;
+  --bs-danger: #dc2626;
+  --bs-link-color: var(--px-navy);
+  --bs-link-color-rgb: 12, 45, 94;
+  --bs-link-hover-color: var(--px-coral);
+  --bs-link-hover-color-rgb: 228, 87, 46;
+  --bs-border-color: var(--px-line);
+  --bs-border-radius: var(--px-radius-sm);
+  --bs-border-radius-sm: 8px;
+  --bs-border-radius-lg: var(--px-radius);
+  --bs-border-radius-xl: var(--px-radius-lg);
+  --bs-box-shadow: var(--px-sh-md);
+  --bs-box-shadow-sm: var(--px-sh-sm);
+  --bs-box-shadow-lg: var(--px-sh-lg);
+  --bs-focus-ring-color: rgba(228, 87, 46, .25);
+}
+
+/* ---------- 2. BASE ---------- */
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--px-font-body);
+  color: var(--px-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6,
+.dashboard-title, .section-title, .page-title, .card-title, .modal-title {
+  font-family: var(--px-font-display);
+  letter-spacing: -0.02em;
+}
+
+:lang(hi) h1, :lang(hi) h2, :lang(hi) h3, :lang(mr) h1, :lang(mr) h2, :lang(mr) h3 { letter-spacing: 0; }
+
+a { transition: color .15s ease; }
+
+::selection { background: var(--px-coral-soft); color: var(--px-navy-strong); }
+
+:focus-visible {
+  outline: 3px solid rgba(228, 87, 46, .45);
+  outline-offset: 2px;
+}
+
+img, video, canvas, svg { max-width: 100%; }
+
+/* ---------- 3. BUTTONS ---------- */
+.btn {
+  font-family: var(--px-font-body);
+  font-weight: 600;
+  letter-spacing: 0;
+  transition: background-color .18s var(--px-ease), border-color .18s var(--px-ease),
+              color .18s var(--px-ease), box-shadow .18s var(--px-ease), transform .18s var(--px-ease);
+}
+.btn:focus-visible { box-shadow: var(--px-ring); }
+
+.btn-primary {
+  --bs-btn-bg: var(--px-navy);
+  --bs-btn-border-color: var(--px-navy);
+  --bs-btn-hover-bg: var(--px-navy-strong);
+  --bs-btn-hover-border-color: var(--px-navy-strong);
+  --bs-btn-active-bg: var(--px-navy-strong);
+  --bs-btn-active-border-color: var(--px-navy-strong);
+  --bs-btn-disabled-bg: var(--px-navy);
+  --bs-btn-disabled-border-color: var(--px-navy);
+  --bs-btn-focus-shadow-rgb: 12, 45, 94;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--px-navy);
+  --bs-btn-border-color: var(--px-line-strong);
+  --bs-btn-hover-bg: var(--px-navy);
+  --bs-btn-hover-border-color: var(--px-navy);
+  --bs-btn-active-bg: var(--px-navy);
+  --bs-btn-active-border-color: var(--px-navy);
+  --bs-btn-focus-shadow-rgb: 12, 45, 94;
+}
+.btn-danger {
+  --bs-btn-bg: var(--px-coral);
+  --bs-btn-border-color: var(--px-coral);
+  --bs-btn-hover-bg: var(--px-coral-strong);
+  --bs-btn-hover-border-color: var(--px-coral-strong);
+  --bs-btn-active-bg: var(--px-coral-strong);
+  --bs-btn-active-border-color: var(--px-coral-strong);
+}
+.btn-outline-danger {
+  --bs-btn-color: var(--px-coral-strong);
+  --bs-btn-border-color: rgba(228, 87, 46, .45);
+  --bs-btn-hover-bg: var(--px-coral);
+  --bs-btn-hover-border-color: var(--px-coral);
+  --bs-btn-active-bg: var(--px-coral-strong);
+  --bs-btn-active-border-color: var(--px-coral-strong);
+}
+.btn-dark {
+  --bs-btn-bg: var(--px-navy);
+  --bs-btn-border-color: var(--px-navy);
+  --bs-btn-hover-bg: var(--px-navy-strong);
+  --bs-btn-hover-border-color: var(--px-navy-strong);
+}
+.btn-light {
+  --bs-btn-bg: var(--px-paper);
+  --bs-btn-border-color: var(--px-line);
+  --bs-btn-hover-bg: var(--px-paper-alt);
+  --bs-btn-hover-border-color: var(--px-line-strong);
+  --bs-btn-color: var(--px-ink);
+}
+.btn-outline-secondary {
+  --bs-btn-color: var(--px-ink-soft);
+  --bs-btn-border-color: var(--px-line-strong);
+  --bs-btn-hover-bg: var(--px-paper-alt);
+  --bs-btn-hover-color: var(--px-navy);
+  --bs-btn-hover-border-color: var(--px-line-strong);
+}
+
+/* Brand action buttons used by the portals */
+.btn-prayas, .btn-coral, .btn-brand {
+  background: linear-gradient(180deg, #ee6a3f, var(--px-coral) 55%, var(--px-coral-strong));
+  border-color: var(--px-coral);
+  color: #fff;
+  box-shadow: var(--px-sh-brand);
+}
+.btn-prayas:hover, .btn-coral:hover, .btn-brand:hover,
+.btn-prayas:focus, .btn-coral:focus, .btn-brand:focus {
+  background: linear-gradient(180deg, var(--px-coral), var(--px-coral-strong));
+  border-color: var(--px-coral-strong);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* ---------- 4. FORMS ---------- */
+.form-control, .form-select {
+  border-color: var(--px-line-strong);
+  border-radius: var(--px-radius-sm);
+  color: var(--px-ink);
+  font-family: var(--px-font-body);
+  transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--px-coral);
+  box-shadow: var(--px-ring);
+}
+.form-control::placeholder { color: #9aa3b4; }
+.form-label { color: var(--px-ink); font-weight: 600; }
+.form-check-input:checked { background-color: var(--px-coral); border-color: var(--px-coral); }
+.form-check-input:focus { border-color: var(--px-coral); box-shadow: var(--px-ring); }
+.input-group-text { background: var(--px-paper-alt); border-color: var(--px-line-strong); color: var(--px-ink-soft); }
+
+/* ---------- 5. SURFACES ---------- */
+.card {
+  --bs-card-border-color: var(--px-line);
+  --bs-card-border-radius: var(--px-radius);
+  --bs-card-inner-border-radius: calc(var(--px-radius) - 1px);
+  --bs-card-cap-bg: var(--px-paper);
+}
+.modal-content { border: 1px solid var(--px-line); border-radius: var(--px-radius-lg); box-shadow: var(--px-sh-lg); }
+.dropdown-menu {
+  --bs-dropdown-border-color: var(--px-line);
+  --bs-dropdown-border-radius: var(--px-radius-sm);
+  --bs-dropdown-link-active-bg: var(--px-coral-soft);
+  --bs-dropdown-link-active-color: var(--px-coral-strong);
+  box-shadow: var(--px-sh-md);
+}
+
+/* Tables */
+.table { --bs-table-color: var(--px-ink); --bs-table-border-color: var(--px-line); }
+.table > thead th {
+  font-family: var(--px-font-body);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--px-ink-mute);
+}
+.table-responsive { -webkit-overflow-scrolling: touch; }
+
+/* Alerts & badges */
+.alert { border-radius: var(--px-radius-sm); border-width: 1px; }
+.alert-danger { --bs-alert-bg: #fdeee8; --bs-alert-border-color: #f6c3b0; --bs-alert-color: #9a3412; }
+.alert-primary, .alert-info { --bs-alert-bg: var(--px-navy-soft); --bs-alert-border-color: #c3d1e8; --bs-alert-color: var(--px-navy); }
+.badge { font-weight: 600; letter-spacing: .01em; }
+.bg-primary { background-color: var(--px-navy) !important; }
+.text-primary { color: var(--px-navy) !important; }
+.border-primary { border-color: var(--px-navy) !important; }
+
+/* Pagination, nav, progress */
+.pagination {
+  --bs-pagination-color: var(--px-navy);
+  --bs-pagination-hover-color: var(--px-coral-strong);
+  --bs-pagination-focus-box-shadow: var(--px-ring);
+  --bs-pagination-active-bg: var(--px-navy);
+  --bs-pagination-active-border-color: var(--px-navy);
+  --bs-pagination-border-color: var(--px-line);
+}
+.nav-pills { --bs-nav-pills-link-active-bg: var(--px-navy); }
+.nav-link { --bs-nav-link-color: var(--px-ink-soft); --bs-nav-link-hover-color: var(--px-navy); }
+.progress { --bs-progress-bg: #edf0f5; --bs-progress-bar-bg: var(--px-coral); border-radius: var(--px-pill); }
+
+/* ---------- 6. MANPOWER PORTAL SHELL ---------- */
+#sidebar {
+  background:
+    radial-gradient(420px 260px at 110% -10%, rgba(228, 87, 46, .16), transparent 60%),
+    linear-gradient(180deg, var(--px-navy) 0%, #0a2550 55%, var(--px-navy-strong) 100%);
+}
+#sidebar .brand-header { background: rgba(7, 28, 61, .55); }
+#sidebar .nav-label { color: #8fa3c4; }
+#sidebar .nav-link { color: #d5def0; border-radius: 0 var(--px-radius-sm) var(--px-radius-sm) 0; margin-right: 10px; }
+#sidebar .nav-link i { color: #9db0d1; }
+#sidebar .nav-link:hover { background: rgba(255, 255, 255, .07); }
+#sidebar .nav-link.active {
+  background: linear-gradient(90deg, rgba(228, 87, 46, .22), rgba(228, 87, 46, .06));
+  border-left-color: var(--px-coral);
+}
+#sidebar.collapsed .nav-link { margin-right: 0; border-radius: 0; }
+
+.top-navbar {
+  background: rgba(255, 255, 255, .88);
+  -webkit-backdrop-filter: saturate(160%) blur(12px);
+  backdrop-filter: saturate(160%) blur(12px);
+  border-bottom-color: var(--px-line);
+}
+.top-navbar .breadcrumb-custom { min-width: 0; }
+.top-navbar .breadcrumb-custom > span:last-child {
+  max-width: 34ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.top-navbar .search-input { border-radius: var(--px-pill); }
+.btn-nav-icon, .user-profile-btn { border-radius: var(--px-radius-sm); }
+.user-avatar-circle { background: linear-gradient(135deg, var(--px-navy), var(--px-navy-2)); }
+
+.page-container { min-width: 0; }
+
+.summary-card, .card-enterprise, .filter-panel {
+  border: 1px solid var(--px-line);
+  border-radius: var(--px-radius);
+  box-shadow: var(--px-sh-sm);
+}
+.summary-card { transition: transform .2s var(--px-ease), box-shadow .2s var(--px-ease), border-color .2s var(--px-ease); }
+.summary-card:hover { transform: translateY(-2px); box-shadow: var(--px-sh-md); border-color: var(--px-line-strong); }
+.summary-card .metric-value { font-family: var(--px-font-display); letter-spacing: -0.02em; }
+.summary-card .icon-box { border-radius: 12px; }
+.card-enterprise .card-header { border-radius: var(--px-radius) var(--px-radius) 0 0; }
+.card-enterprise .card-footer { border-radius: 0 0 var(--px-radius) var(--px-radius); }
+.badge-status { border-radius: var(--px-pill); }
+.nav-tabs-custom .nav-link.active { color: var(--px-navy); border-bottom-color: var(--px-coral); }
+.empty-state-icon { border-radius: var(--px-radius); }
+
+/* ---------- 7. RESPONSIVE GUARDS ---------- */
+@media (max-width: 991.98px) {
+  .top-navbar { padding-left: 16px; padding-right: 16px; }
+  .top-navbar .breadcrumb-custom > span:last-child { max-width: 22ch; }
+}
+@media (max-width: 575.98px) {
+  .container, .container-fluid { padding-left: 16px; padding-right: 16px; }
+  .page-container { padding-left: 16px !important; padding-right: 16px !important; }
+  .modal-dialog { margin: 12px; }
+  .table-responsive { border-radius: var(--px-radius-sm); }
+  .btn-lg { padding: .65rem 1.1rem; font-size: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

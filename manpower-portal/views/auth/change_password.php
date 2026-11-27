@@ -59,7 +59,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             --prayas-navy: #0F2042;
             --prayas-blue: #003366;
             --prayas-gold: #E89218;
-            --prayas-slate: #1E293B;
+            --prayas-slate: #1c2b45;
         }
         body {
             background: linear-gradient(135deg, #0a1730 0%, #0F2042 100%);
@@ -96,6 +96,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             width: auto;
         }
     </style>
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 <body class="py-4">
 <?php require_once __DIR__ . '/../../includes/portal_header.php'; ?>
