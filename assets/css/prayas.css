@@ -373,6 +373,31 @@ section > .wrap > .lead { margin-bottom: 28px; }
 .page-hero p:empty { display: none; }
 .page-hero .eyebrow { color: var(--accent-2-light); }
 
+/* Inner-page hero with a photo: text left, photo right; stacks under 900px */
+.page-hero.has-media { padding: 72px 0 72px; }
+.page-hero.has-media .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: 56px;
+  align-items: center;
+}
+.page-hero-text { min-width: 0; }
+.page-hero-media .photo-slot {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .55);
+}
+.page-hero-media .photo-slot:not(.filled) {
+  background:
+    radial-gradient(400px 220px at 85% 0%, rgba(228, 87, 46, .4), transparent 60%),
+    linear-gradient(135deg, #123a73, #0a2550);
+}
+@media (max-width: 900px) {
+  .page-hero.has-media { padding: 56px 0 48px; }
+  .page-hero.has-media .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .page-hero-media .photo-slot { aspect-ratio: 16 / 9 !important; }
+}
+
 /* ---------- 6. HOME HERO ---------- */
 .hero {
   padding: 72px 0 88px;
