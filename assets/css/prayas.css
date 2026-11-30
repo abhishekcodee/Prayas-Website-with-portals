@@ -1350,8 +1350,15 @@ footer::before {
 .footer-brand h3 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 14px; }
 .footer-brand img { height: 70px; width: auto; margin-bottom: 16px; }
 .footer-brand p { max-width: 380px; line-height: 1.7; color: #9aa6bd; }
-.footer-social { display: flex; gap: 10px; margin-top: 16px; }
-.footer-social a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255, 255, 255, .06); display: flex; align-items: center; justify-content: center; font-size: 13px; color: #c7cede; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.footer-social a { width: 38px; height: 38px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #fff !important; border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 4px 12px rgba(0, 0, 0, .25); transition: transform .18s ease, box-shadow .18s ease, filter .18s ease; }
+.footer-social a:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 8px 18px rgba(0, 0, 0, .35); filter: brightness(1.08); color: #fff !important; }
+.footer-social a svg { width: 19px; height: 19px; display: block; flex-shrink: 0; }
+.footer-social a.social-fb { background: #1877F2; }
+.footer-social a.social-x { background: #0f1419; border-color: rgba(255, 255, 255, .24); }
+.footer-social a.social-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.footer-social a.social-in { background: #0A66C2; }
+.footer-social a.social-yt { background: #FF0000; }
 footer h5 {
   color: #fff;
   font-size: 12.5px;
