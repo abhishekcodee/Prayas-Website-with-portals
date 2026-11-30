@@ -373,8 +373,21 @@ section > .wrap > .lead { margin-bottom: 28px; }
 .page-hero p:empty { display: none; }
 .page-hero .eyebrow { color: var(--accent-2-light); }
 
-/* Inner-page hero with a photo: text left, photo right; stacks under 900px */
-.page-hero.has-media { padding: 72px 0 72px; }
+/* Inner-page heroes (every page except Home) share ONE height per breakpoint:
+   the navy title band with a photo (About, Resources, Contact, legal pages)
+   and the full-width photo banner (Students, Employers). */
+:root { --inner-hero-h: 520px; }
+@media (max-width: 900px) { :root { --inner-hero-h: 440px; } }
+
+/* Title band with a photo: text left, photo right on desktop */
+.page-hero.has-media {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: var(--inner-hero-h);
+  padding: 0;
+}
+.page-hero.has-media > .wrap { width: 100%; }
 .page-hero.has-media .wrap {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
@@ -392,10 +405,26 @@ section > .wrap > .lead { margin-bottom: 28px; }
     radial-gradient(400px 220px at 85% 0%, rgba(228, 87, 46, .4), transparent 60%),
     linear-gradient(135deg, #123a73, #0a2550);
 }
+/* Tablet / mobile: the photo sits behind the title (dimmed), so the band keeps
+   the same height on every page instead of growing with a stacked photo */
 @media (max-width: 900px) {
-  .page-hero.has-media { padding: 56px 0 48px; }
-  .page-hero.has-media .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .page-hero-media .photo-slot { aspect-ratio: 16 / 9 !important; }
+  .page-hero.has-media .wrap { grid-template-columns: minmax(0, 1fr); }
+  .page-hero-media { position: absolute; inset: 0; z-index: -2; }
+  .page-hero-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 28, 61, .72) 0%, rgba(7, 28, 61, .86) 100%);
+  }
+  .page-hero-media .photo-slot {
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto !important;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .page-hero-media .photo-slot:not(.filled)::after { display: none; }
 }
 
 /* ---------- 6. HOME HERO ---------- */
@@ -525,9 +554,17 @@ section > .wrap > .lead { margin-bottom: 28px; }
 }
 
 /* Students / MSME pages: hero holds a banner photo slot */
-.hero > .wrap > .photo-slot { border-radius: var(--radius-lg); box-shadow: var(--sh-md); }
-.hero > .wrap > .photo-slot:not(.filled) { aspect-ratio: auto !important; height: clamp(150px, 20vw, 260px); }
-.hero:has(> .wrap > .photo-slot) { padding: 32px 0 8px; }
+/* Same height as the other inner-page heroes, full width like the title band */
+.hero:has(> .wrap > .photo-slot) { padding: 0; }
+.hero:has(> .wrap > .photo-slot)::before { display: none; }
+.hero:has(> .wrap > .photo-slot) > .wrap { max-width: none; padding: 0 !important; }
+.hero > .wrap > .photo-slot {
+  height: var(--inner-hero-h);
+  min-height: 0;
+  aspect-ratio: auto !important;
+  border-radius: 0;
+  box-shadow: none;
+}
 
 /* ---------- 7. PHOTO SLOTS ---------- */
 .photo-slot {
