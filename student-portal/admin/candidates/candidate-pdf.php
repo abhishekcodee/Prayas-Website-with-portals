@@ -136,7 +136,7 @@ h1,h2,h3{
 
 .header{
     text-align:center;
-    border-bottom:2px solid #0F172A;
+    border-bottom:2px solid #0b1424;
     padding-bottom:10px;
     margin-bottom:20px;
 }
@@ -146,7 +146,7 @@ h1,h2,h3{
 }
 
 .section-title{
-    background:#0F172A;
+    background:#0b1424;
     color:#fff;
     padding:8px 10px;
     font-size:14px;

@@ -234,7 +234,7 @@ $photo=$candidate['photo'] ?? '';
 
 body{
     background:#f5f7fb;
-    color:#1e293b;
+    color:#1c2b45;
     padding:30px;
 }
 
@@ -248,7 +248,7 @@ body{
 }
 
 .report-header{
-    background:#0F172A;
+    background:#0b1424;
     color:#fff;
     padding:30px;
     display:flex;
@@ -279,7 +279,7 @@ body{
     height:130px;
     border-radius:12px;
     overflow:hidden;
-    border:4px solid #ef6b6b;
+    border:4px solid #e4572e;
 
 }
 
@@ -307,7 +307,7 @@ body{
 .summary-info h2{
 
     font-size:30px;
-    color:#0F172A;
+    color:#0b1424;
 
 }
 
@@ -327,9 +327,9 @@ body{
 .section-title{
 
     font-size:20px;
-    color:#EF6B6B;
+    color:#e4572e;
     margin-bottom:20px;
-    border-left:5px solid #EF6B6B;
+    border-left:5px solid #e4572e;
     padding-left:12px;
 
 }
@@ -361,7 +361,7 @@ body{
 
 .info-box strong{
 
-    color:#0f172a;
+    color:#0b1424;
 
 }
 
@@ -374,7 +374,7 @@ body{
 
 .report-table th{
 
-    background:#0F172A;
+    background:#0b1424;
     color:#fff;
     padding:12px;
     text-align:left;
@@ -417,7 +417,7 @@ gap:12px;
 
 .skill{
 
-background:#EF6B6B;
+background:#e4572e;
 color:#fff;
 padding:10px 16px;
 border-radius:30px;
@@ -430,7 +430,7 @@ font-weight:600;
 
     background:#fff;
 
-    border-left:5px solid #EF6B6B;
+    border-left:5px solid #e4572e;
 
     border-radius:12px;
 
@@ -444,7 +444,7 @@ font-weight:600;
 
 .card h3{
 
-    color:#0F172A;
+    color:#0b1424;
 
     margin-bottom:10px;
 
@@ -466,7 +466,7 @@ display:inline-block;
 
 padding:12px 20px;
 
-background:#2563EB;
+background:#0c2d5e;
 
 color:#fff;
 
@@ -480,7 +480,7 @@ font-weight:600;
 
 .download-btn:hover{
 
-background:#1d4ed8;
+background:#071c3d;
 
 }
 
@@ -516,11 +516,11 @@ margin-top:15px;
 }
 
 .btn-print{
-    background:#2563EB;
+    background:#0c2d5e;
 }
 
 .btn-print:hover{
-    background:#1d4ed8;
+    background:#071c3d;
 }
 
 .btn-pdf{
@@ -540,6 +540,9 @@ margin-top:15px;
 }
 
 </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 
 <body>

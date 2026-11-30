@@ -62,7 +62,7 @@ if (!$user || $user['profile_confirmed'] == 0) {
 <!-- GOOGLE FONT -->
 
 <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
     rel="stylesheet"
 >
 
@@ -88,10 +88,10 @@ body{
             135deg,
             #f8fbff 0%,
             #f4f7fc 50%,
-            #fff7f7 100%
+            #fdeee8 100%
         );
 
-    color:#0f172a;
+    color:#0b1424;
 
     min-height:100vh;
 
@@ -119,8 +119,8 @@ body{
     background:
         linear-gradient(
             135deg,
-            #ef6b6b,
-            #e25555
+            #e4572e,
+            #c9441d
         );
 
     color:#ffffff;
@@ -136,7 +136,7 @@ body{
 
     font-weight:800;
 
-    color:#0f172a;
+    color:#0b1424;
 
     margin:0;
 
@@ -158,7 +158,7 @@ body{
 
     background:#fff1f1;
 
-    color:#e25555;
+    color:#c9441d;
 
     border:1px solid #ffd7d7;
 
@@ -219,8 +219,8 @@ body{
     background:
         linear-gradient(
             135deg,
-            #ef6b6b,
-            #e25555
+            #e4572e,
+            #c9441d
         );
 
     color:#ffffff;
@@ -229,7 +229,7 @@ body{
 
     box-shadow:
         0 12px 28px
-        rgba(239,107,107,.25);
+        rgba(228, 87, 46,.25);
 
 }
 
@@ -242,7 +242,7 @@ body{
 
     margin-bottom:8px;
 
-    color:#0f172a;
+    color:#0b1424;
 
 }
 
@@ -274,7 +274,7 @@ body{
 
     box-shadow:
         0 18px 45px
-        rgba(15,23,42,.08);
+        rgba(11, 20, 36,.08);
 
 }
 
@@ -290,8 +290,8 @@ body{
     background:
         linear-gradient(
             135deg,
-            #0f172a,
-            #1e293b
+            #0b1424,
+            #1c2b45
         );
 
     color:#ffffff;
@@ -377,7 +377,7 @@ body{
 
 .section-heading i{
 
-    color:#ef6b6b;
+    color:#e4572e;
 
     font-size:20px;
 
@@ -449,7 +449,7 @@ body{
 
     background:#fff1f1;
 
-    color:#ef6b6b;
+    color:#e4572e;
 
     font-size:17px;
 
@@ -462,7 +462,7 @@ body{
 
     font-weight:800;
 
-    color:#0f172a;
+    color:#0b1424;
 
 }
 
@@ -530,7 +530,7 @@ body{
 
     background:#fff1f1;
 
-    color:#e25555;
+    color:#c9441d;
 
     font-size:12px;
 
@@ -646,7 +646,7 @@ body{
 
     display:block;
 
-    color:#0f172a;
+    color:#0b1424;
 
     font-size:14px;
 
@@ -664,8 +664,8 @@ body{
     background:
         linear-gradient(
             135deg,
-            #ef6b6b,
-            #e25555
+            #e4572e,
+            #c9441d
         );
 
     color:#ffffff;
@@ -686,7 +686,7 @@ body{
 
     box-shadow:
         0 8px 20px
-        rgba(239,107,107,.25);
+        rgba(228, 87, 46,.25);
 
     transition:.25s;
 
@@ -702,7 +702,7 @@ body{
 
     box-shadow:
         0 12px 25px
-        rgba(239,107,107,.32);
+        rgba(228, 87, 46,.32);
 
 }
 
@@ -814,7 +814,7 @@ body{
 .brand-title {
     margin: 0;
 
-    color: #0F172A;
+    color: #0b1424;
 
     font-size: 17px;
     font-weight: 700;
@@ -838,7 +838,7 @@ body{
     align-items: center;
 
     background: #FFF1F1;
-    color: #E25555;
+    color: #c9441d;
 
     border: 1px solid #FFD7D7;
 
@@ -934,10 +934,10 @@ body{
 
     background:#ffffff;
 
-    border-top:3px solid #EF6B6B;
+    border-top:3px solid #e4572e;
     border-bottom:1px solid #E8EDF3;
 
-    box-shadow:0 2px 12px rgba(15,23,42,.04);
+    box-shadow:0 2px 12px rgba(11, 20, 36,.04);
 
     overflow:visible;
 }
@@ -1009,7 +1009,7 @@ body{
 .brand-title{
     margin:0;
 
-    color:#0F172A;
+    color:#0b1424;
 
     font-family:"Inter",sans-serif;
 
@@ -1047,7 +1047,7 @@ body{
 
     border-radius:20px;
 
-    background:#EF6B6B;
+    background:#e4572e;
 }
 
 
@@ -1071,7 +1071,7 @@ body{
     border:1px solid #F4CACA;
     border-radius:30px;
 
-    background:#FFF7F7;
+    background:#fdeee8;
 
     color:#D95757;
 
@@ -1085,7 +1085,7 @@ body{
 
 .step-badge i{
     font-size:12px;
-    color:#EF6B6B;
+    color:#e4572e;
 }
 
 
@@ -1218,6 +1218,8 @@ body{
 }
 </style>
 
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 
 

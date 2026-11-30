@@ -8,7 +8,12 @@ gallery-4.jpg
 gallery-5.jpg
 gallery-6.jpg
 gap-mentorship.jpg
+hero-about.jpg
+hero-contact.jpg
+hero-privacy.jpg
+hero-resources.jpg
 hero-technician.jpg
+hero-terms.jpg
 hiring-process.jpg
 impact-facility.jpg
 journey-1.jpg

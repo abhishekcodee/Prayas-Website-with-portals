@@ -247,6 +247,8 @@ function dashboardStatusClass($status)
     <link rel="stylesheet"
           href="assets/css/admin.css">
 
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 
 <body>

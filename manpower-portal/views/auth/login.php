@@ -6,7 +6,7 @@
  * Features:
  * - Fluid dual-column layout with enterprise brand showcase & trust metrics
  * - Ambient radial lighting and subtle tech-grid background
- * - Modern typography (Plus Jakarta Sans & Inter)
+ * - Modern typography ('Inter' & Inter)
  * - Quick-fill demo credentials for evaluation/testing
  * - Interactive password reveal with accessibility states
  * - Preserves 100% backend AuthController, CSRF & Session security
@@ -69,10 +69,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>Sign In — PRAYAS Industry Manpower Portal</title>
     <link rel="icon" type="image/png" href="<?= app_url('/assets/images/favicon.png') ?>">
     
-    <!-- Enterprise Typography: Plus Jakarta Sans & Inter -->
+    <!-- Enterprise Typography: 'Inter' & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
@@ -85,11 +85,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             --brand-navy-950: #070B14;
             --brand-navy-900: #0B1120;
             --brand-navy-800: #131D33;
-            --brand-navy-700: #1E293B;
+            --brand-navy-700: #1c2b45;
             --surface-card: #FFFFFF;
             --surface-muted: #F8FAFC;
             --border-light: #E2E8F0;
-            --text-heading: #0F172A;
+            --text-heading: #0b1424;
             --text-body: #475569;
             --text-muted: #94A3B8;
         }
@@ -99,11 +99,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         body {
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background-color: var(--brand-navy-950);
             background-image: 
                 radial-gradient(circle at 15% 15%, rgba(239, 68, 68, 0.18) 0%, transparent 45%),
-                radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.14) 0%, transparent 50%),
+                radial-gradient(circle at 85% 80%, rgba(12, 45, 94, 0.14) 0%, transparent 50%),
                 linear-gradient(180deg, #070B14 0%, #0B1120 100%);
             min-height: 100vh;
             display: flex;
@@ -206,7 +206,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .enterprise-auth-card {
             width: 100%;
             max-width: 1080px;
-            background: rgba(15, 23, 42, 0.7);
+            background: rgba(11, 20, 36, 0.7);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -236,7 +236,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             left: 0;
             right: 0;
             height: 3px;
-            background: linear-gradient(90deg, var(--brand-primary), #3B82F6, #10B981);
+            background: linear-gradient(90deg, var(--brand-primary), #1d4f91, #10B981);
         }
 
         .brand-badge-row {
@@ -438,7 +438,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             padding: 12px 14px 12px 0;
             font-size: 0.94rem;
             font-weight: 500;
-            color: #0F172A;
+            color: #0b1424;
             background: transparent;
             font-family: inherit;
         }
@@ -542,7 +542,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         .register-callout a {
-            color: #0F172A;
+            color: #0b1424;
             font-weight: 700;
             text-decoration: none;
             margin-left: 4px;
@@ -611,6 +611,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
         }
     </style>
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 <body>
 

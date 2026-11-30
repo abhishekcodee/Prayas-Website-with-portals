@@ -111,7 +111,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
             <!-- Header Section -->
             <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
                 <div>
-                    <h4 class="fw-bold mb-1" style="color: var(--prayas-navy, #0F172A);">
+                    <h4 class="fw-bold mb-1" style="color: var(--prayas-navy, #0b1424);">
                         <i class="bi bi-cpu text-primary me-2"></i>Candidate Sourcing & Algorithmic Matching
                     </h4>
                     <p class="text-muted small mb-0">
@@ -122,7 +122,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                     <form method="POST" action="<?= app_url('views/recruiter/candidate_matching.php?requirement_id=' . $selectedReqId) ?>">
                         <?= renderCSRFField() ?>
                         <input type="hidden" name="action" value="run_matching">
-                        <button type="submit" class="btn btn-primary btn-sm shadow-sm" style="background: var(--prayas-coral, #EF6B6B); border-color: var(--prayas-coral, #EF6B6B);">
+                        <button type="submit" class="btn btn-primary btn-sm shadow-sm" style="background: var(--prayas-coral, #e4572e); border-color: var(--prayas-coral, #e4572e);">
                             <i class="bi bi-arrow-repeat me-1"></i>Run Matching Algorithm
                         </button>
                     </form>
@@ -223,7 +223,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                 <div class="card border-0 shadow-sm" style="border-radius: 10px;">
                     <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
                         <h6 class="fw-bold mb-0 text-dark">
-                            <i class="bi bi-people me-2" style="color: var(--prayas-coral, #EF6B6B);"></i>Ranked Candidate Pool for <?= htmlspecialchars($currentReq['requirement_id']) ?>
+                            <i class="bi bi-people me-2" style="color: var(--prayas-coral, #e4572e);"></i>Ranked Candidate Pool for <?= htmlspecialchars($currentReq['requirement_id']) ?>
                         </h6>
                         <span class="badge bg-light text-secondary border">Showing <?= count($matches) ?> candidates</span>
                     </div>
@@ -236,7 +236,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                                 <form method="POST" action="<?= app_url('views/recruiter/candidate_matching.php?requirement_id=' . $selectedReqId) ?>">
                                     <?= renderCSRFField() ?>
                                     <input type="hidden" name="action" value="run_matching">
-                                    <button type="submit" class="btn btn-primary btn-sm" style="background: var(--prayas-coral, #EF6B6B); border-color: var(--prayas-coral, #EF6B6B);">
+                                    <button type="submit" class="btn btn-primary btn-sm" style="background: var(--prayas-coral, #e4572e); border-color: var(--prayas-coral, #e4572e);">
                                         <i class="bi bi-arrow-repeat me-1"></i>Execute Matching Engine
                                     </button>
                                 </form>
@@ -353,7 +353,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                                                     <div class="modal fade" id="explainModal<?= (int)$m['id'] ?>" tabindex="-1" aria-hidden="true" style="text-align: left;">
                                                         <div class="modal-dialog modal-dialog-centered">
                                                             <div class="modal-content border-0 shadow">
-                                                                <div class="modal-header py-2 text-white" style="background: var(--prayas-navy, #0F172A);">
+                                                                <div class="modal-header py-2 text-white" style="background: var(--prayas-navy, #0b1424);">
                                                                     <h6 class="modal-title fw-bold">Score Breakdown — <?= htmlspecialchars($m['candidate_name']) ?></h6>
                                                                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                                                                 </div>

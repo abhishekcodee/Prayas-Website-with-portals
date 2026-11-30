@@ -170,13 +170,13 @@ body {
 
         radial-gradient(
             circle at top left,
-            rgba(239,107,107,.15),
+            rgba(228, 87, 46,.15),
             transparent 32%
         ),
 
         radial-gradient(
             circle at bottom right,
-            rgba(37,99,235,.12),
+            rgba(12, 45, 94,.12),
             transparent 35%
         ),
 
@@ -190,7 +190,7 @@ body {
 
     padding: 30px;
 
-    color: #0f172a;
+    color: #0b1424;
 
 }
 
@@ -221,7 +221,7 @@ body {
     box-shadow:
 
         0 30px 70px
-        rgba(15,23,42,.13);
+        rgba(11, 20, 36,.13);
 
     border:
 
@@ -244,9 +244,9 @@ body {
 
         linear-gradient(
             145deg,
-            #0f172a 0%,
+            #0b1424 0%,
             #172554 55%,
-            #1e3a8a 100%
+            #0c2d5e 100%
         );
 
     color: white;
@@ -273,7 +273,7 @@ body {
     border-radius: 50%;
 
     background:
-        rgba(239,107,107,.16);
+        rgba(228, 87, 46,.16);
 
     top: -130px;
     right: -130px;
@@ -331,8 +331,8 @@ body {
 
         linear-gradient(
             135deg,
-            #ef6b6b,
-            #e25555
+            #e4572e,
+            #c9441d
         );
 
     display: flex;
@@ -350,7 +350,7 @@ body {
     box-shadow:
 
         0 10px 30px
-        rgba(239,107,107,.30);
+        rgba(228, 87, 46,.30);
 
 }
 
@@ -398,7 +398,7 @@ body {
 
 .brand-panel h1 span {
 
-    color: #ef6b6b;
+    color: #e4572e;
 
 }
 
@@ -458,9 +458,9 @@ body {
 
     padding: 7px 13px;
 
-    background: #fff1f2;
+    background: #fdeee8;
 
-    color: #e25555;
+    color: #c9441d;
 
     border-radius: 30px;
 
@@ -480,7 +480,7 @@ body {
 
     font-size: 34px;
 
-    color: #0f172a;
+    color: #0b1424;
 
     margin-bottom: 10px;
 
@@ -561,7 +561,7 @@ body {
 
     font-size: 15px;
 
-    color: #0f172a;
+    color: #0b1424;
 
     background: #f8fafc;
 
@@ -575,12 +575,12 @@ body {
 
     background: white;
 
-    border-color: #ef6b6b;
+    border-color: #e4572e;
 
     box-shadow:
 
         0 0 0 4px
-        rgba(239,107,107,.10);
+        rgba(228, 87, 46,.10);
 
 }
 
@@ -625,14 +625,14 @@ body {
 
 .alert-error {
 
-    background: #fff1f2;
+    background: #fdeee8;
 
     border:
 
         1px solid
         #fecdd3;
 
-    color: #be123c;
+    color: #c9441d;
 
 }
 
@@ -654,8 +654,8 @@ body {
 
         linear-gradient(
             135deg,
-            #ef6b6b,
-            #e25555
+            #e4572e,
+            #c9441d
         );
 
     color: white;
@@ -673,7 +673,7 @@ body {
     box-shadow:
 
         0 12px 25px
-        rgba(239,107,107,.25);
+        rgba(228, 87, 46,.25);
 
 }
 
@@ -685,7 +685,7 @@ body {
     box-shadow:
 
         0 16px 32px
-        rgba(239,107,107,.32);
+        rgba(228, 87, 46,.32);
 
 }
 
@@ -799,6 +799,8 @@ body {
 
 </style>
 
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 
 <body>

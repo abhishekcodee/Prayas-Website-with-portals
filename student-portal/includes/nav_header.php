@@ -27,7 +27,7 @@ $is_student_logged_in = !empty($_SESSION['user_id']) || !empty($_SESSION['logged
 ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <link rel="stylesheet" href="<?= $site_root ?>assets/i18n/i18n.css">
 
@@ -43,7 +43,7 @@ header.website-header {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid #e4ded2 !important;
-  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   box-sizing: border-box;
 }
 header.website-header .nav-row {
@@ -90,7 +90,7 @@ header.website-header nav.desktop-nav a {
 }
 header.website-header nav.desktop-nav a:hover,
 header.website-header nav.desktop-nav a.active {
-  color: #e8622c !important;
+  color: #e4572e !important;
 }
 header.website-header .dd {
   position: relative !important;
@@ -123,7 +123,7 @@ header.website-header .dd > div a {
 }
 header.website-header .dd > div a:hover {
   background: #f1ede4 !important;
-  color: #e8622c !important;
+  color: #e4572e !important;
 }
 header.website-header .nav-ctas {
   display: flex !important;
@@ -150,18 +150,18 @@ header.website-header .nav-ctas .btn:hover {
   transform: translateY(-1px) !important;
 }
 header.website-header .nav-ctas .btn-primary {
-  background: #e8622c !important;
+  background: #e4572e !important;
   color: #ffffff !important;
   border: none !important;
-  box-shadow: 0 4px 14px rgba(232, 98, 44, 0.35) !important;
+  box-shadow: 0 4px 14px rgba(228, 87, 46, 0.35) !important;
 }
 header.website-header .nav-ctas .btn-secondary {
   background: transparent !important;
-  color: #0f4c81 !important;
-  border: 1.5px solid #0f4c81 !important;
+  color: #0c2d5e !important;
+  border: 1.5px solid #0c2d5e !important;
 }
 header.website-header .nav-ctas .btn-secondary:hover {
-  background: rgba(15, 76, 129, 0.05) !important;
+  background: rgba(12, 45, 94, 0.05) !important;
 }
 header.website-header .hamburger {
   display: none;
@@ -199,6 +199,16 @@ header.website-header .mobile-menu a {
   color: #0b1220 !important;
   text-decoration: none !important;
   border-bottom: 1px solid #e4ded2 !important;
+}
+/* Small screens: CTA buttons move into the menu (same pattern as the public site) */
+@media (max-width: 540px) {
+  header.website-header .nav-ctas { gap: 8px !important; }
+  header.website-header .nav-ctas > a[data-i18n="k020"],
+  header.website-header .nav-ctas > a[data-i18n="k021"],
+  header.website-header .nav-ctas > div:not(.lang-switcher) { display: none !important; }
+}
+@media (min-width: 541px) {
+  header.website-header .mobile-menu a.menu-cta-mobile { display: none !important; }
 }
 </style>
 
@@ -238,7 +248,7 @@ header.website-header .mobile-menu a {
       <?php if (!empty($is_student_logged_in) && basename($_SERVER['PHP_SELF'] ?? '') === 'dashboard.php'): ?>
         <?php if (!empty($user['full_name'])): ?>
           <div style="display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:#f1ede4;border-radius:999px;font-size:12.5px;font-weight:600;color:#0b1220;border:1px solid #e4ded2;">
-            <i class="fa-solid fa-circle-user" style="color:#e8622c;font-size:16px;"></i>
+            <i class="fa-solid fa-circle-user" style="color:#e4572e;font-size:16px;"></i>
             <span><?= htmlspecialchars($user['full_name']) ?></span>
           </div>
         <?php endif; ?>
@@ -261,11 +271,12 @@ header.website-header .mobile-menu a {
     <a href="<?= $url_resources ?>" data-i18n="k024">Resources</a>
     <a href="<?= $url_contact ?>" data-i18n="k019">Contact</a>
     <?php if (!empty($is_student_logged_in)): ?>
-      <a href="<?= $url_student_dashboard ?>" style="color:#e8622c;font-weight:700">Dashboard</a>
+      <a href="<?= $url_student_dashboard ?>" style="color:#e4572e;font-weight:700">Dashboard</a>
       <a href="<?= $url_student_logout ?>" style="color:#dc2626;font-weight:700" data-i18n="portal.logout">Logout</a>
     <?php else: ?>
-      <a href="<?= $url_student_login ?>" style="color:#e8622c;font-weight:700" data-i18n="k025">Student Portal Login</a>
-      <a href="<?= $url_student_register ?>" style="color:#0f4c81;font-weight:700">Student Register</a>
+      <a href="<?= $url_student_login ?>" style="color:#e4572e;font-weight:700" data-i18n="k025">Student Portal Login</a>
+      <a href="<?= $url_student_register ?>" style="color:#0c2d5e;font-weight:700">Student Register</a>
+      <a href="<?= $url_manpower ?>" class="menu-cta-mobile" style="color:#0c2d5e;font-weight:700" data-i18n="k020">Hire Talent</a>
     <?php endif; ?>
   </div>
 </header>

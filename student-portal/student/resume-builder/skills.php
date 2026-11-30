@@ -21,6 +21,8 @@ if(!isset($_SESSION['user_id'])){
 
 <link rel="stylesheet" href="../../assets/css/resume-builder.css">
 
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../../assets/css/prayas-portal.css">
 </head>
 
 <body class="bg-light">

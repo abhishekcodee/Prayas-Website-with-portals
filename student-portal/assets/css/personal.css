@@ -5,25 +5,25 @@
 
 :root{
 
-    --primary:#2563eb;
-    --primary-dark:#1e40af;
-    --secondary:#3b82f6;
+    --primary:#0c2d5e;
+    --primary-dark:#071c3d;
+    --secondary:#1d4f91;
 
     --success:#16a34a;
     --danger:#ef4444;
     --warning:#f59e0b;
 
-    --bg:#f4f7fc;
+    --bg:#f5f7fb;
     --card:#ffffff;
 
-    --text:#0f172a;
-    --text-light:#64748b;
+    --text:#0b1424;
+    --text-light:#6b7487;
 
-    --border:#dbe3ef;
+    --border:#e4e8ef;
 
-    --shadow-sm:0 5px 15px rgba(15,23,42,.05);
-    --shadow:0 15px 40px rgba(15,23,42,.08);
-    --shadow-lg:0 25px 60px rgba(15,23,42,.12);
+    --shadow-sm:0 5px 15px rgba(11, 20, 36,.05);
+    --shadow:0 15px 40px rgba(11, 20, 36,.08);
+    --shadow-lg:0 25px 60px rgba(11, 20, 36,.12);
 
 }
 
@@ -112,9 +112,9 @@ Header
 
     linear-gradient(
     135deg,
-    #1e3a8a,
-    #2563eb,
-    #3b82f6
+    #0c2d5e,
+    #0c2d5e,
+    #1d4f91
     );
 
     color:white;
@@ -401,7 +401,7 @@ textarea.form-control{
 
     box-shadow:
 
-    0 0 0 5px rgba(37,99,235,.12);
+    0 0 0 5px rgba(12, 45, 94,.12);
 
 }
 
@@ -607,7 +607,7 @@ a:hover{
 
     background:#fff;
 
-    box-shadow:0 12px 30px rgba(15,23,42,.06)!important;
+    box-shadow:0 12px 30px rgba(11, 20, 36,.06)!important;
 
     transition:.35s;
 
@@ -619,7 +619,7 @@ a:hover{
 
     transform:translateY(-4px);
 
-    box-shadow:0 18px 45px rgba(15,23,42,.10)!important;
+    box-shadow:0 18px 45px rgba(11, 20, 36,.10)!important;
 
 }
 
@@ -634,7 +634,7 @@ a:hover{
 
     border:none;
 
-    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    background:linear-gradient(135deg,#0c2d5e,#071c3d);
 
 }
 
@@ -683,7 +683,7 @@ a:hover{
 
     transform:translateY(-3px);
 
-    box-shadow:0 12px 30px rgba(37,99,235,.10);
+    box-shadow:0 12px 30px rgba(12, 45, 94,.10);
 
 }
 
@@ -708,7 +708,7 @@ a:hover{
 
 .sibling-card .card-header{
 
-    background:linear-gradient(135deg,#0ea5e9,#2563eb);
+    background:linear-gradient(135deg,#0ea5e9,#0c2d5e);
 
 }
 
@@ -725,7 +725,7 @@ a:hover{
 
 .btn-primary{
 
-    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    background:linear-gradient(135deg,#0c2d5e,#071c3d);
 
     border:none;
 
@@ -741,7 +741,7 @@ a:hover{
 
     transition:.3s;
 
-    box-shadow:0 12px 24px rgba(37,99,235,.20);
+    box-shadow:0 12px 24px rgba(12, 45, 94,.20);
 
 }
 
@@ -749,7 +749,7 @@ a:hover{
 
     transform:translateY(-2px);
 
-    box-shadow:0 20px 40px rgba(37,99,235,.30);
+    box-shadow:0 20px 40px rgba(12, 45, 94,.30);
 
 }
 
@@ -867,7 +867,7 @@ a:hover{
 
 small a{
 
-    color:#2563eb;
+    color:#0c2d5e;
 
     font-weight:600;
 
@@ -875,7 +875,7 @@ small a{
 
 small a:hover{
 
-    color:#1d4ed8;
+    color:#071c3d;
 
 }
 
@@ -936,7 +936,7 @@ small a:hover{
 
     border-radius:18px;
 
-    box-shadow:0 -8px 25px rgba(15,23,42,.08);
+    box-shadow:0 -8px 25px rgba(11, 20, 36,.08);
 
     margin-top:40px;
 
@@ -996,7 +996,7 @@ small a:hover{
 
 .table thead{
 
-    background:#2563eb;
+    background:#0c2d5e;
 
     color:white;
 
@@ -1021,19 +1021,19 @@ small a:hover{
 
 .shadow-soft{
 
-    box-shadow:0 10px 25px rgba(15,23,42,.05);
+    box-shadow:0 10px 25px rgba(11, 20, 36,.05);
 
 }
 
 .shadow-medium{
 
-    box-shadow:0 18px 40px rgba(15,23,42,.08);
+    box-shadow:0 18px 40px rgba(11, 20, 36,.08);
 
 }
 
 .shadow-large{
 
-    box-shadow:0 25px 60px rgba(15,23,42,.12);
+    box-shadow:0 25px 60px rgba(11, 20, 36,.12);
 
 }
 
@@ -1048,7 +1048,7 @@ small a:hover{
 
     font-weight:700;
 
-    color:#0f172a;
+    color:#0b1424;
 
 }
 
@@ -1124,8 +1124,8 @@ small a:hover{
 ::-webkit-scrollbar-thumb{
 
     background:linear-gradient(
-        #3b82f6,
-        #1d4ed8
+        #1d4f91,
+        #071c3d
     );
 
     border-radius:30px;
@@ -1135,8 +1135,8 @@ small a:hover{
 ::-webkit-scrollbar-thumb:hover{
 
     background:linear-gradient(
-        #2563eb,
-        #1e40af
+        #0c2d5e,
+        #071c3d
     );
 
 }
@@ -1378,22 +1378,22 @@ max-width:1320px;
    Add this at END of personal.css
 ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
 
 :root{
-    --primary:#EF6B6B;
-    --primary-dark:#E25555;
-    --primary-soft:#FFF3F3;
+    --primary:#e4572e;
+    --primary-dark:#c9441d;
+    --primary-soft:#fdeee8;
 
-    --navy:#0F172A;
-    --text:#334155;
-    --text-light:#64748B;
+    --navy:#0c2d5e;
+    --text:#4b5568;
+    --text-light:#6b7487;
 
-    --bg:#F7F9FC;
+    --bg:#f5f7fb;
     --card:#FFFFFF;
-    --border:#E2E8F0;
+    --border:#e4e8ef;
 
-    --shadow:0 12px 35px rgba(15,23,42,.06);
+    --shadow:0 12px 35px rgba(11, 20, 36,.06);
 }
 
 
@@ -1408,14 +1408,14 @@ body.bg-light{
     padding-bottom:60px;
 
     font-family:
-        "Poppins",
+        'Inter',
         "Noto Sans Devanagari",
         sans-serif !important;
 
     background:
         radial-gradient(
             circle at 5% 0%,
-            rgba(239,107,107,.055),
+            rgba(228, 87, 46,.055),
             transparent 25%
         ),
         #F7F9FC !important;
@@ -1439,7 +1439,7 @@ body.bg-light{
     border-bottom:1px solid #E8EDF3;
 
     box-shadow:
-        0 2px 12px rgba(15,23,42,.04);
+        0 2px 12px rgba(11, 20, 36,.04);
 
     position:relative;
     z-index:100;
@@ -1512,7 +1512,7 @@ body.bg-light{
     font-size:15px;
     font-weight:600;
 
-    color:#1E293B;
+    color:#1c2b45;
 
 }
 
@@ -1574,8 +1574,8 @@ body.bg-light > .container > .card{
     background:#FFFFFF;
 
     box-shadow:
-        0 1px 2px rgba(15,23,42,.02),
-        0 14px 38px rgba(15,23,42,.055) !important;
+        0 1px 2px rgba(11, 20, 36,.02),
+        0 14px 38px rgba(11, 20, 36,.055) !important;
 
     transform:none !important;
 }
@@ -1588,8 +1588,8 @@ body.bg-light > .container > .card:hover{
     transform:none !important;
 
     box-shadow:
-        0 1px 2px rgba(15,23,42,.02),
-        0 14px 38px rgba(15,23,42,.055) !important;
+        0 1px 2px rgba(11, 20, 36,.02),
+        0 14px 38px rgba(11, 20, 36,.055) !important;
 
 }
 
@@ -1607,9 +1607,9 @@ body.bg-light > .container > .card > .card-header{
     background:
         linear-gradient(
             135deg,
-            #FFF8F8 0%,
+            #fdeee8 0%,
             #FFFFFF 62%,
-            #FFF3F3 100%
+            #fdeee8 100%
         ) !important;
 
     border:0 !important;
@@ -1757,7 +1757,7 @@ h4{
 
     border-bottom:1px solid #E9EDF2;
 
-    color:#1E293B;
+    color:#1c2b45;
 
     font-size:18px;
 
@@ -1859,7 +1859,7 @@ label,
 
     background:#FFFFFF;
 
-    color:#1E293B;
+    color:#1c2b45;
 
     font-family:inherit;
 
@@ -1892,7 +1892,7 @@ label,
 
     box-shadow:
         0 0 0 3px
-        rgba(239,107,107,.10);
+        rgba(228, 87, 46,.10);
 
     outline:none;
 
@@ -1967,7 +1967,7 @@ input[type="file"]::file-selector-button{
 
     background:#FFF1F1;
 
-    color:#D95C5C;
+    color:#c9441d;
 
     font-family:inherit;
 
@@ -2044,7 +2044,7 @@ input[type="file"]::file-selector-button{
 
     box-shadow:
         0 0 0 3px
-        rgba(239,107,107,.12);
+        rgba(228, 87, 46,.12);
 
 }
 
@@ -2088,7 +2088,7 @@ hr{
 
     box-shadow:
         0 5px 18px
-        rgba(15,23,42,.035) !important;
+        rgba(11, 20, 36,.035) !important;
 
     transform:none !important;
 
@@ -2103,7 +2103,7 @@ hr{
 
     box-shadow:
         0 7px 22px
-        rgba(15,23,42,.05) !important;
+        rgba(11, 20, 36,.05) !important;
 
 }
 
@@ -2125,9 +2125,9 @@ hr{
         #F1DEDE !important;
 
     background:
-        #FFF7F7 !important;
+        #fdeee8 !important;
 
-    color:#1E293B !important;
+    color:#1c2b45 !important;
 
 }
 
@@ -2197,7 +2197,7 @@ hr{
 
     box-shadow:
         0 5px 15px
-        rgba(15,23,42,.035);
+        rgba(11, 20, 36,.035);
 
 }
 
@@ -2220,7 +2220,7 @@ hr{
 
     box-shadow:
         0 5px 18px
-        rgba(15,23,42,.04);
+        rgba(11, 20, 36,.04);
 
 }
 
@@ -2239,7 +2239,7 @@ hr{
         #F1DEDE;
 
     background:
-        #FFF7F7 !important;
+        #fdeee8 !important;
 
     color:#334155 !important;
 
@@ -2353,7 +2353,7 @@ hr{
 
     box-shadow:
         0 5px 14px
-        rgba(239,107,107,.18);
+        rgba(228, 87, 46,.18);
 
 }
 
@@ -2370,7 +2370,7 @@ hr{
 
     box-shadow:
         0 7px 17px
-        rgba(239,107,107,.22);
+        rgba(228, 87, 46,.22);
 
 }
 
@@ -2396,7 +2396,7 @@ hr{
     border-radius:8px !important;
 
     background:
-        #FFF7F7 !important;
+        #fdeee8 !important;
 
     color:
         #D95757 !important;
@@ -2446,7 +2446,7 @@ hr{
     border-radius:7px !important;
 
     background:
-        #FFF5F5 !important;
+        #fdeee8 !important;
 
     color:
         #C94B4B !important;
@@ -2480,7 +2480,7 @@ hr{
 a,
 small a{
 
-    color:#D95C5C;
+    color:#c9441d;
 
     font-weight:500;
 
@@ -2525,7 +2525,7 @@ small a:hover{
 
 .alert-danger{
 
-    background:#FFF3F3;
+    background:#fdeee8;
 
     color:#B74A4A;
 
@@ -2547,7 +2547,7 @@ small a:hover{
 
 .is-invalid{
 
-    border-color:#D95C5C !important;
+    border-color:#c9441d !important;
 
 }
 

@@ -198,7 +198,7 @@ $recentUsersCreated = $pdo->query("SELECT u.id, u.full_name, u.email, u.status, 
                             <div class="metric-value" style="color: var(--deep-navy);"><?= number_format($metrics['company_admins']) ?></div>
                             <div class="supporting-text mt-1">Industry Administrators</div>
                         </div>
-                        <div class="icon-box" style="background: rgba(15, 23, 42, 0.1); color: var(--deep-navy);">
+                        <div class="icon-box" style="background: rgba(11, 20, 36, 0.1); color: var(--deep-navy);">
                             <i class="bi bi-person-badge"></i>
                         </div>
                     </div>

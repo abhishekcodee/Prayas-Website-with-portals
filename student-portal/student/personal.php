@@ -46,6 +46,9 @@ $userLanguages = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
 <link rel="stylesheet" href="../assets/css/personal.css">
 
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="../assets/css/prayas-portal.css">
 </head>
 
 <body class="bg-light">

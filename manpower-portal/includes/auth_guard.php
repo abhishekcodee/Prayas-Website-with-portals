@@ -134,9 +134,10 @@ function renderForbiddenResponse(string $reason): void
         // Silently continue to forbidden display
     }
 
-    echo '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>403 Forbidden - Access Denied</title>';
+    echo '<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="UTF-8"><title>403 Forbidden - Access Denied</title>';
     echo '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">';
-    echo '<style>body{background:#0F2042;color:#fff;}.card{border-radius:12px;background:#ffffff;color:#1e293b;}</style>';
+    echo '<link rel="stylesheet" href="' . app_url('/assets/css/prayas-portal.css') . '">';
+    echo '<style>body{background:linear-gradient(135deg,#0c2d5e 0%,#081d3f 55%,#060f22 100%);color:#fff;}.card{border-radius:24px;background:#ffffff;color:#1c2b45;}</style>';
     echo '</head><body class="d-flex align-items-center min-vh-100">';
     echo '<div class="container text-center"><div class="card p-5 shadow-lg mx-auto" style="max-width:550px;">';
     echo '<div class="text-danger mb-3"><svg width="64" height="64" fill="currentColor" viewBox="0 0 16 16"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 13A6 6 0 1 1 8 2a6 6 0 0 1 0 12z"/><path d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0zM7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 4.995z"/></svg></div>';

@@ -47,11 +47,11 @@ if (isset($_POST['request_reset'])) {
 
                 $mail->Subject = "Password Reset Request - PRAYAS Student Portal";
                 $mail->Body = "
-                <div style='font-family: Arial, sans-serif; padding: 20px; color: #1E293B;'>
-                    <h2 style='color: #EF6B6B;'>PRAYAS Student Portal</h2>
+                <div style='font-family: Arial, sans-serif; padding: 20px; color: #1c2b45;'>
+                    <h2 style='color: #e4572e;'>PRAYAS Student Portal</h2>
                     <p>Hello <b>" . htmlspecialchars($user['full_name']) . "</b>,</p>
                     <p>You requested a password reset for your student candidate account.</p>
-                    <div style='background: #F8FAFC; border: 2px dashed #EF6B6B; padding: 15px; border-radius: 8px; text-align: center; font-size: 24px; font-weight: bold; letter-spacing: 4px; color: #0F172A;'>
+                    <div style='background: #F8FAFC; border: 2px dashed #e4572e; padding: 15px; border-radius: 8px; text-align: center; font-size: 24px; font-weight: bold; letter-spacing: 4px; color: #0b1424;'>
                         $otp
                     </div>
                     <p style='font-size: 0.9rem; color: #64748B; margin-top: 15px;'>This verification code is valid for 15 minutes. If you did not request this, please ignore this message.</p>
@@ -80,6 +80,8 @@ if (isset($_POST['request_reset'])) {
     <title>Forgot Password | PRAYAS Student Portal</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- PRAYAS design system (portal theme) -->
+    <link rel="stylesheet" href="assets/css/prayas-portal.css">
 </head>
 <body>
 

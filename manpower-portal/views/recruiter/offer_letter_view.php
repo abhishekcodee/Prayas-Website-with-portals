@@ -59,18 +59,18 @@ if (!$offer) {
     padding: 50px;
     border: 1px solid #e2e8f0;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
-    font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    color: #1e293b;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1c2b45;
     line-height: 1.6;
 }
 .offer-header-border {
-    border-bottom: 3px solid #EF6B6B;
+    border-bottom: 3px solid #e4572e;
     padding-bottom: 20px;
     margin-bottom: 30px;
 }
 .term-number {
     font-weight: 700;
-    color: #0F172A;
+    color: #0b1424;
     min-width: 25px;
 }
 </style>
@@ -98,7 +98,7 @@ if (!$offer) {
             <!-- Organization & Company Header -->
             <div class="offer-header-border d-flex justify-content-between align-items-start">
                 <div>
-                    <h3 class="fw-bold mb-0" style="color: #0F172A; letter-spacing: -0.5px;">
+                    <h3 class="fw-bold mb-0" style="color: #0b1424; letter-spacing: -0.5px;">
                         <?= htmlspecialchars($offer['company_name']) ?>
                     </h3>
                     <div class="small text-muted mt-1">
@@ -111,7 +111,7 @@ if (!$offer) {
                     </div>
                 </div>
                 <div class="text-end">
-                    <div class="badge" style="background-color: #EF6B6B; font-size: 0.8rem; padding: 6px 12px;">
+                    <div class="badge" style="background-color: #e4572e; font-size: 0.8rem; padding: 6px 12px;">
                         FORMAL OFFER OF EMPLOYMENT
                     </div>
                     <div class="small text-muted mt-2">
@@ -190,7 +190,7 @@ if (!$offer) {
             </table>
 
             <!-- Standard Terms & Conditions -->
-            <h6 class="fw-bold text-uppercase mt-4 mb-3" style="color: #0F172A; font-size: 0.85rem; letter-spacing: 0.5px;">
+            <h6 class="fw-bold text-uppercase mt-4 mb-3" style="color: #0b1424; font-size: 0.85rem; letter-spacing: 0.5px;">
                 Terms &amp; Conditions of Employment:
             </h6>
             <ol class="small text-secondary ps-3 mb-4" style="line-height: 1.7;">

@@ -215,12 +215,12 @@ require_once __DIR__ . '/../../includes/sidebar.php';
         <?php require_once __DIR__ . '/../../includes/alerts.php'; ?>
 
         <!-- Enterprise Page Header -->
-        <div class="card-enterprise mb-4" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #ffffff; border: none;">
+        <div class="card-enterprise mb-4" style="background: linear-gradient(135deg, #0b1424 0%, #1c2b45 100%); color: #ffffff; border: none;">
             <div class="card-body p-4">
                 <div class="row align-items-center">
                     <div class="col-md-8">
                         <div class="d-flex align-items-center mb-2">
-                            <span class="badge" style="background-color: #EF6B6B; color: #ffffff; font-weight: 700; letter-spacing: 0.5px; margin-right: 12px; font-size: 0.75rem;">
+                            <span class="badge" style="background-color: #e4572e; color: #ffffff; font-weight: 700; letter-spacing: 0.5px; margin-right: 12px; font-size: 0.75rem;">
                                 RECRUITMENT DESK 2.0
                             </span>
                             <span class="text-white-50 small">PRAYAS Industry Partnership</span>
@@ -234,7 +234,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                         <a href="<?= app_url('/views/industry/requirements.php') ?>" class="btn btn-outline-light btn-sm me-2">
                             <i class="bi bi-briefcase me-1"></i>My Requisitions
                         </a>
-                        <a href="<?= app_url('/views/industry/dashboard.php') ?>" class="btn btn-sm text-white" style="background-color: #EF6B6B;">
+                        <a href="<?= app_url('/views/industry/dashboard.php') ?>" class="btn btn-sm text-white" style="background-color: #e4572e;">
                             <i class="bi bi-speedometer2 me-1"></i>Industry Admin
                         </a>
                     </div>
@@ -362,21 +362,21 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                 </div>
             </div>
             <div class="col-12 col-md-6">
-                <div class="card-enterprise p-3 d-flex align-items-center justify-content-between h-100 border-start border-4" style="border-left-color: #EF6B6B !important;">
+                <div class="card-enterprise p-3 d-flex align-items-center justify-content-between h-100 border-start border-4" style="border-left-color: #e4572e !important;">
                     <div>
                         <div class="text-muted small fw-semibold text-uppercase" style="font-size: 0.72rem;">14. Positions Fulfilled vs Open Vacancies</div>
-                        <div class="h3 fw-bold mb-0" style="color: #0F172A;">
+                        <div class="h3 fw-bold mb-0" style="color: #0b1424;">
                             <?= $positionsFulfilled ?> <span class="fs-6 text-muted fw-normal">/ <?= $totalVacancies ?> Vacancies Demanded</span>
                         </div>
                         <?php 
                             $overallPct = $totalVacancies > 0 ? min(100, round(($positionsFulfilled / $totalVacancies) * 100, 1)) : 0;
                         ?>
                         <div class="progress mt-2" style="height: 6px; width: 220px;">
-                            <div class="progress-bar" style="background-color: #EF6B6B; width: <?= (int)$overallPct ?>%"></div>
+                            <div class="progress-bar" style="background-color: #e4572e; width: <?= (int)$overallPct ?>%"></div>
                         </div>
                     </div>
                     <div class="text-end">
-                        <div class="h4 fw-bold mb-0" style="color: #EF6B6B;"><?= $overallPct ?>%</div>
+                        <div class="h4 fw-bold mb-0" style="color: #e4572e;"><?= $overallPct ?>%</div>
                         <small class="text-muted">Plant Fulfillment Rate</small>
                     </div>
                 </div>
@@ -387,7 +387,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
         <div class="card-enterprise mb-4">
             <div class="card-header bg-white py-3 border-bottom d-flex justify-content-between align-items-center">
                 <h6 class="fw-bold mb-0 text-dark">
-                    <i class="bi bi-funnel-fill me-2" style="color: #EF6B6B;"></i>16-Stage Recruitment Funnel Progression
+                    <i class="bi bi-funnel-fill me-2" style="color: #e4572e;"></i>16-Stage Recruitment Funnel Progression
                 </h6>
                 <span class="badge bg-light text-secondary border">Real-Time Sync</span>
             </div>
@@ -519,7 +519,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                                             <span class="text-muted"><?= $tJoi ?> / <?= $tDem ?> (<?= $tPct ?>%)</span>
                                         </div>
                                         <div class="progress" style="height: 6px;">
-                                            <div class="progress-bar" style="background-color: #EF6B6B; width: <?= $tPct ?>%"></div>
+                                            <div class="progress-bar" style="background-color: #e4572e; width: <?= $tPct ?>%"></div>
                                         </div>
                                     </div>
                                 <?php endforeach; ?>
@@ -576,7 +576,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
                     </div>
 
                     <div class="col-md-2 d-flex gap-1 align-self-end">
-                        <button type="submit" class="btn btn-sm flex-grow-1 text-white" style="background-color: #EF6B6B;">
+                        <button type="submit" class="btn btn-sm flex-grow-1 text-white" style="background-color: #e4572e;">
                             <i class="bi bi-funnel me-1"></i>Filter
                         </button>
                         <a href="<?= app_url('/views/industry/recruitment_pipeline.php') ?><?= ($userRole === 'super_admin') ? '?company_id=' . $companyId : '' ?>" class="btn btn-outline-secondary btn-sm" title="Clear Filters">
@@ -591,7 +591,7 @@ require_once __DIR__ . '/../../includes/sidebar.php';
         <div class="card-enterprise">
             <div class="card-header bg-white py-3 border-bottom d-flex justify-content-between align-items-center">
                 <h6 class="fw-bold mb-0 text-dark">
-                    <i class="bi bi-people-fill me-2" style="color: #EF6B6B;"></i>Matched Candidates in Active Pipeline
+                    <i class="bi bi-people-fill me-2" style="color: #e4572e;"></i>Matched Candidates in Active Pipeline
                     <span class="badge bg-light text-dark border ms-2"><?= count($candidates) ?> Profiles</span>
                 </h6>
                 <div class="d-flex align-items-center gap-2">
