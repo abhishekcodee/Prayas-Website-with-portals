@@ -322,4 +322,12 @@ footer nav.footer-nav a:hover{transform:translateX(4px);}
   .calc{padding:24px;}
   .legal-body{margin-top:-24px;border-radius:18px;}
   .cta-band{padding:40px 20px;border-radius:18px;}
+  footer{padding:48px 0 96px;}
+  .footer-grid{grid-template-columns:1fr !important;gap:30px !important;margin-bottom:28px !important;}
+  .footer-brand p{max-width:none !important;}
+  footer h5{margin-bottom:12px !important;}
+  footer nav.footer-nav{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px 16px !important;}
+  .footer-social-icons,.footer-social{gap:12px !important;margin-top:16px !important;}
+  .footer-legal-links{padding:16px 0 8px !important;font-size:13px !important;}
+  .footer-bottom{padding-top:16px !important;font-size:12px !important;line-height:1.6 !important;}
 }
